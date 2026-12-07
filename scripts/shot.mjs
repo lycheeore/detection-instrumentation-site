@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // 零依赖 CDP 截图：node scripts/shot.mjs <url> <out.png> [--w 1440] [--h 900] [--wait 1200] [--full]
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { spawn } from 'node:child_process'
 import { setTimeout as sleep } from 'node:timers/promises'
@@ -16,11 +17,21 @@ const FULL = args.includes('--full')
 const PORT = Number(opt('port', 9333))
 
 const CANDIDATES = [
-  'C:/Users/27735/.agent-browser/browsers/chrome-153.0.8010.36/chrome.exe',
+  process.env.CHROME_PATH,
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
-]
+  'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
+  'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  '/usr/bin/google-chrome',
+  '/usr/bin/chromium',
+].filter(Boolean)
+// 本机若把 Chrome 装在 ~/.agent-browser/browsers/ 下，动态扫一遍（不写死用户名）
+const AGENT_DIR = path.join(os.homedir(), '.agent-browser', 'browsers')
+if (fs.existsSync(AGENT_DIR)) {
+  for (const d of fs.readdirSync(AGENT_DIR)) CANDIDATES.unshift(path.join(AGENT_DIR, d, 'chrome.exe'))
+}
 const chrome = CANDIDATES.find(p => fs.existsSync(p))
-if (!chrome) { console.error('找不到 Chrome'); process.exit(2) }
+if (!chrome) { console.error('找不到 Chrome，可用 CHROME_PATH 环境变量指定'); process.exit(2) }
 
 const userDir = path.join(process.cwd(), '.figcheck', 'cdp-profile')
 try { fs.rmSync(userDir, { recursive: true, force: true }) } catch {}

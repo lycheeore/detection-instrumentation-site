@@ -9,9 +9,12 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const argv = process.argv.slice(2)
 const srcIdx = argv.indexOf('--src')
-const SRC = srcIdx >= 0
-  ? argv[srcIdx + 1]
-  : 'C:/Users/27735/Desktop/检测技术与仪表-期末复习'
+const SRC = srcIdx >= 0 ? argv[srcIdx + 1] : process.env.CRASH_SRC
+if (!SRC) {
+  console.error('用法：node scripts/import-crash.mjs --src <期末复习资料目录>')
+  console.error('或设环境变量 CRASH_SRC 指向该目录')
+  process.exit(1)
+}
 const OUT = path.join(ROOT, 'content', 'crash')
 
 // 源文件名（不含扩展名）→ 目标文档 id

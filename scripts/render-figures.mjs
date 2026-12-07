@@ -2,6 +2,7 @@
 // 把 SVG 图渲染成 PNG（浅色 + 深色），用于肉眼核对坐标是否错位。
 // 用法：node scripts/render-figures.mjs [id ...]     输出到 .figcheck/
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -11,12 +12,21 @@ const DIR = path.join(ROOT, 'content', 'figures')
 const OUT = path.join(ROOT, '.figcheck')
 
 const CANDIDATES = [
-  'C:/Users/27735/.agent-browser/browsers/chrome-153.0.8010.36/chrome.exe',
+  process.env.CHROME_PATH,
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
   'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
-]
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  '/usr/bin/google-chrome',
+  '/usr/bin/chromium',
+].filter(Boolean)
+// 本机若把 Chrome 装在 ~/.agent-browser/browsers/ 下，动态扫一遍（不写死用户名）
+const AGENT_DIR = path.join(os.homedir(), '.agent-browser', 'browsers')
+if (fs.existsSync(AGENT_DIR)) {
+  for (const d of fs.readdirSync(AGENT_DIR)) CANDIDATES.unshift(path.join(AGENT_DIR, d, 'chrome.exe'))
+}
 const chrome = CANDIDATES.find(p => fs.existsSync(p))
-if (!chrome) { console.error('找不到 Chrome/Edge'); process.exit(2) }
+if (!chrome) { console.error('找不到 Chrome/Edge，可用 CHROME_PATH 环境变量指定'); process.exit(2) }
 
 const LIGHT = `
   --fig-ink:#26231F; --fig-ink2:#8E8881; --fig-line:#E3E0DA; --fig-bg:#FBFAF8;
