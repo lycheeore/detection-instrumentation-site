@@ -151,7 +151,7 @@ for (const [file, order, title, subtitle, weight, minutes, tags] of SPEC) {
 
   const sourceBits = []
   if (fm.source) sourceBits.push(fm.source)
-  if (fm.teacher) sourceBits.push(`授课教师：${fm.teacher}`)
+  // 公开仓库不写入授课教师姓名（原始素材的 teacher 字段在此忽略）
   if (fm.created) sourceBits.push(`整理于 ${fm.created}`)
   sourceBits.push(`原始文件：${file}.md`)
 
