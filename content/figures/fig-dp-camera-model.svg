@@ -1,0 +1,76 @@
+<svg viewBox="0 0 680 326" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="针孔相机成像与单应变换及误差传播">
+  <text x="20" y="22" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">针孔相机成像、单应变换与误差传播</text>
+
+  <!-- 相机 -->
+  <rect x="50" y="50" width="90" height="50" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="126" y="82" width="16" height="24" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="92" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">相机</text>
+
+  <!-- 地面 -->
+  <line x1="40" y1="290" x2="390" y2="290" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="45" y="306" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">地面（世界平面）</text>
+
+  <!-- 相机高度 h -->
+  <line x1="142" y1="94" x2="142" y2="290" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="136" y="200" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">相机高度 h</text>
+
+  <!-- 光轴 -->
+  <line x1="142" y1="94" x2="338" y2="290" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="305" y="240" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">光轴</text>
+  <text x="278" y="214" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">深度 Z</text>
+
+  <!-- 水平参考线与俯角 -->
+  <line x1="142" y1="94" x2="200" y2="94" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="204" y="98" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">水平线</text>
+  <path d="M182 94 A40 40 0 0 1 170.3 122.3" fill="none" stroke="var(--fig-warn)" stroke-width="1.5"/>
+  <text x="188" y="118" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">俯角 θ</text>
+
+  <!-- 成像平面（虚拟像平面） -->
+  <line x1="191.5" y1="106.7" x2="154.7" y2="143.5" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="124" y1="152" x2="156" y2="141" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="120" y="156" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">成像平面</text>
+
+  <!-- 投影光线 P → O → p -->
+  <line x1="250" y1="290" x2="164.1" y2="134.1" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <circle cx="250" cy="290" r="3.5" fill="var(--fig-accent2)"/>
+  <text x="250" y="306" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">P（世界坐标）</text>
+  <circle cx="164.1" cy="134.1" r="3.5" fill="var(--fig-ink)"/>
+  <line x1="196" y1="136" x2="168" y2="134.6" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="200" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">像素点 p</text>
+
+  <!-- 光心 O -->
+  <circle cx="142" cy="94" r="3.5" fill="var(--fig-ink)"/>
+  <text x="150" y="80" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">光心 O</text>
+  <text x="136" y="120" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">焦距 f</text>
+
+  <!-- 右侧：误差传播 -->
+  <text x="415" y="52" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">像素误差 → 世界误差</text>
+
+  <!-- 像素网格 -->
+  <rect x="425" y="68" width="56" height="44" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="453" y="79" width="14" height="11" fill="var(--fig-accent2)"/>
+  <line x1="439" y1="68" x2="439" y2="112" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="453" y1="68" x2="453" y2="112" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="467" y1="68" x2="467" y2="112" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="425" y1="79" x2="481" y2="79" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="425" y1="90" x2="481" y2="90" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="425" y1="101" x2="481" y2="101" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="490" y="86" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">标注误差 δ</text>
+  <text x="490" y="102" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">（随机误差）</text>
+
+  <line x1="530" y1="112" x2="530" y2="134" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M530 140 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="420" y="140" width="220" height="40" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="530" y="165" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">横向误差 ∝ Z / f</text>
+
+  <line x1="530" y1="180" x2="530" y2="192" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M530 198 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="420" y="198" width="220" height="40" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="530" y="223" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">深度误差 ∝ Z² / f</text>
+
+  <text x="415" y="258" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">Z 越大、f 越小 → 放大越厉害</text>
+  <text x="415" y="276" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">俯角 θ 增大 → 等效深度 Z 变小</text>
+  <text x="415" y="294" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">→ 世界误差显著下降</text>
+</svg>

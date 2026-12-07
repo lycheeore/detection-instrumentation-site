@@ -1,0 +1,84 @@
+<svg viewBox="0 0 680 216" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五个静态指标的特征曲线：灵敏度、分辨率、死区、变差、线性度">
+  <rect x="10" y="16" width="124" height="180" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="72" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">灵敏度</text>
+  <line x1="32" y1="136" x2="113" y2="136" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M120 136 l-8 -4 v8 z" fill="var(--fig-ink2)"/>
+  <line x1="32" y1="136" x2="32" y2="57" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M32 50 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <text x="24" y="62" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">y</text>
+  <text x="122" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">x</text>
+  <line x1="32" y1="136" x2="112" y2="70" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="57" y1="115" x2="97" y2="115" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="97" y1="115" x2="97" y2="82" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="77" y="128" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Δx</text>
+  <text x="101" y="100" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Δy</text>
+  <text x="72" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">S = Δy / Δx</text>
+  <text x="72" y="174" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">斜率 = 灵敏度</text>
+
+  <rect x="144" y="16" width="124" height="180" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="206" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">分辨率</text>
+  <line x1="166" y1="136" x2="247" y2="136" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M254 136 l-8 -4 v8 z" fill="var(--fig-ink2)"/>
+  <line x1="166" y1="136" x2="166" y2="57" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M166 50 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <text x="158" y="62" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">y</text>
+  <text x="256" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">x</text>
+  <path d="M166 136 H180 V122 H194 V108 H208 V94 H222 V80 H236" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M166 136 H180 V122" fill="none" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="172" y="70" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">最小可分辨 Δx</text>
+  <text x="206" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">能检出的最小 Δx</text>
+  <text x="206" y="174" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">数字表用位数表示</text>
+
+  <rect x="278" y="16" width="124" height="180" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="340" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">死区</text>
+  <line x1="300" y1="136" x2="381" y2="136" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M388 136 l-8 -4 v8 z" fill="var(--fig-ink2)"/>
+  <line x1="300" y1="136" x2="300" y2="57" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M300 50 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <text x="292" y="62" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">y</text>
+  <text x="390" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">x</text>
+  <path d="M320 136 L380 70" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M300 136 H320" fill="none" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="320" y1="136" x2="320" y2="124" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="306" y1="128" x2="314" y2="128" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <path d="M300 128 l6 -3 v6 z" fill="var(--fig-accent2)"/>
+  <path d="M320 128 l-6 -3 v6 z" fill="var(--fig-accent2)"/>
+  <text x="302" y="120" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">死区</text>
+  <text x="324" y="86" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">S = 0</text>
+  <text x="340" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">输入变而输出不变</text>
+  <text x="340" y="174" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">摩擦 · 间隙 · 偏置</text>
+
+  <rect x="412" y="16" width="124" height="180" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="474" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">变差（回差）</text>
+  <line x1="434" y1="136" x2="515" y2="136" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M522 136 l-8 -4 v8 z" fill="var(--fig-ink2)"/>
+  <line x1="434" y1="136" x2="434" y2="57" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M434 50 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <text x="426" y="62" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">y</text>
+  <text x="524" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">x</text>
+  <path d="M434 136 Q474 125 514 70" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M434 136 Q474 85 514 70" fill="none" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="474" y1="94" x2="474" y2="114" stroke="var(--fig-ink)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="480" y="106" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Δ″</text>
+  <text x="482" y="130" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">正行程</text>
+  <text x="446" y="78" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">反行程</text>
+  <text x="474" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">正反行程输出之差</text>
+  <text x="474" y="174" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">变差 = Δ″max / L</text>
+
+  <rect x="546" y="16" width="124" height="180" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="608" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">线性度</text>
+  <line x1="568" y1="136" x2="649" y2="136" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M656 136 l-8 -4 v8 z" fill="var(--fig-ink2)"/>
+  <line x1="568" y1="136" x2="568" y2="57" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M568 50 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <text x="560" y="62" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">y</text>
+  <text x="658" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">x</text>
+  <line x1="568" y1="136" x2="648" y2="70" stroke="var(--fig-ink2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M568 136 Q608 62 648 70" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="608" y1="83" x2="608" y2="103" stroke="var(--fig-ink)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="616" y="108" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Δ′</text>
+  <text x="574" y="70" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">实际曲线</text>
+  <text x="596" y="130" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">理论直线</text>
+  <text x="608" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">偏离理论直线的程度</text>
+  <text x="608" y="174" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">非线性 = Δ′max / L</text>
+</svg>

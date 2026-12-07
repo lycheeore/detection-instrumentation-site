@@ -1,0 +1,35 @@
+<svg viewBox="0 0 680 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="热电偶中间温度定律示意：总热电势只取决于两端温度">
+  <text x="210" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">A 丝（正极）</text>
+  <text x="210" y="162" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">B 丝（负极）</text>
+
+  <line x1="90" y1="80" x2="570" y2="80" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="90" y1="140" x2="570" y2="140" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <line x1="90" y1="80" x2="90" y2="140" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <circle cx="90" cy="80" r="4" fill="var(--fig-accent2)"/>
+  <circle cx="90" cy="140" r="4" fill="var(--fig-accent2)"/>
+  <line x1="570" y1="80" x2="570" y2="140" stroke="var(--fig-accent)" stroke-width="2"/>
+  <circle cx="570" cy="80" r="4" fill="var(--fig-accent)"/>
+  <circle cx="570" cy="140" r="4" fill="var(--fig-accent)"/>
+
+  <line x1="330" y1="60" x2="330" y2="170" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="330" cy="80" r="3.5" fill="var(--fig-ink2)"/>
+  <circle cx="330" cy="140" r="3.5" fill="var(--fig-ink2)"/>
+  <text x="330" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">tn</text>
+
+  <text x="210" y="114" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">E_AB(t, tn)</text>
+  <text x="450" y="114" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">E_AB(tn, t₀)</text>
+  <text x="210" y="130" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">第 ① 段</text>
+  <text x="450" y="130" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">第 ② 段</text>
+
+  <text x="90" y="190" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-accent2)">热端 t</text>
+  <text x="90" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">被测温度</text>
+  <text x="330" y="190" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">中间温度 tn</text>
+  <text x="330" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接线盒处</text>
+  <text x="570" y="190" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-accent)">冷端 t₀</text>
+  <text x="570" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">仪表端</text>
+
+  <rect x="140" y="232" width="400" height="44" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="251" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">E(t, t₀) = E(t, tn) + E(tn, t₀)</text>
+  <text x="340" y="269" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">总热电势只由两端温度 t、t₀ 决定，与 tn 无关</text>
+</svg>

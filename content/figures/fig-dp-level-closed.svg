@@ -1,0 +1,50 @@
+<svg viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="密闭容器差压液位测量与负迁移来源">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">密闭容器：差压变送器测压差（负迁移来源）</text>
+
+  <rect x="60" y="50" width="180" height="190" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="61" y="120" width="178" height="119" fill="var(--fig-accent2)" fill-opacity="0.22"/>
+  <line x1="60" y1="120" x2="240" y2="120" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="150" y="112" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">液面</text>
+  <text x="150" y="185" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">被测液体 ρ</text>
+  <text x="150" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">零液位</text>
+  <text x="150" y="76" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">气相压力 p₀（波动）</text>
+
+  <line x1="40" y1="120" x2="40" y2="240" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="34" y1="120" x2="46" y2="120" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="34" y1="240" x2="46" y2="240" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="30" y="185" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">H</text>
+
+  <line x1="240" y1="70" x2="420" y2="70" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="420" y1="70" x2="420" y2="255" stroke="var(--fig-ink)" stroke-width="2"/>
+  <circle cx="240" cy="70" r="4" fill="var(--fig-ink)"/>
+  <text x="330" y="62" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">负压侧（接气相）</text>
+  <text x="430" y="136" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">引压管充</text>
+  <text x="430" y="154" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">隔离液 ρ</text>
+  <text x="430" y="172" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">柱高 h</text>
+  <text x="430" y="196" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">p₋ = p₀ + ρgh</text>
+
+  <line x1="240" y1="240" x2="300" y2="240" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="240" y1="240" x2="300" y2="240" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="300" y1="240" x2="300" y2="295" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="300" y1="295" x2="340" y2="295" stroke="var(--fig-accent)" stroke-width="2"/>
+  <circle cx="240" cy="240" r="4" fill="var(--fig-accent)"/>
+  <text x="300" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">正压侧取压口</text>
+  <text x="276" y="322" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">p₊ = p₀ + ρgH</text>
+
+  <line x1="318" y1="240" x2="318" y2="295" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="312" y1="240" x2="324" y2="240" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="312" y1="295" x2="324" y2="295" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="326" y="272" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">h</text>
+
+  <rect x="340" y="255" width="140" height="60" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="410" y="280" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">差压变送器</text>
+  <text x="410" y="302" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">Δp = p₊ − p₋</text>
+
+  <line x1="480" y1="285" x2="540" y2="285" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M540 285 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="548" y="281" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">4~20 mA</text>
+  <text x="548" y="299" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">H=0 → 4 mA</text>
+
+  <rect x="20" y="336" width="640" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="358" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">Δp = ρgH − ρgh　　H=0 时 Δp₀ = −ρgh &lt; 0 → 负迁移，迁移量 B = ρgh</text>
+</svg>

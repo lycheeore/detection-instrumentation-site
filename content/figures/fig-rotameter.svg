@@ -1,0 +1,45 @@
+<svg viewBox="0 0 680 338" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="转子流量计：恒压差变节流面积">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">转子流量计：恒压差、变节流面积</text>
+
+  <path d="M110 60 L140 250 L180 250 L210 60 Z" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M132 165 L188 165 L182 190 L138 190 Z" fill="var(--fig-accent2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="160" y="182" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">转子 ρ_f</text>
+
+  <line x1="160" y1="244" x2="160" y2="205" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M160 205 l-5 10 h10 z" fill="var(--fig-accent)"/>
+  <text x="160" y="272" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">流体自下而上</text>
+
+  <line x1="195" y1="155" x2="270" y2="155" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="188" y1="200" x2="270" y2="200" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <circle cx="195" cy="155" r="3" fill="var(--fig-ink2)"/>
+  <circle cx="188" cy="200" r="3" fill="var(--fig-ink2)"/>
+  <text x="278" y="159" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">下游 p₂</text>
+  <text x="278" y="204" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">上游 p₁</text>
+  <text x="278" y="228" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">Δp = p₁ − p₂ 恒定</text>
+
+  <line x1="95" y1="178" x2="132" y2="178" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="100" y1="178" x2="100" y2="250" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="94" y1="178" x2="106" y2="178" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="94" y1="250" x2="106" y2="250" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="88" y="218" text-anchor="end" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">h</text>
+
+  <text x="160" y="50" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">锥形管（截面上大下小）</text>
+  <text x="20" y="96" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">环形流通</text>
+  <text x="20" y="114" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">面积 A₀</text>
+  <text x="20" y="132" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">随 h 变</text>
+  <line x1="76" y1="126" x2="128" y2="163" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <rect x="390" y="50" width="270" height="220" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="525" y="76" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">力平衡决定"压差恒定"</text>
+  <text x="406" y="102" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">f₁ = V_f·ρ_f·g　（重力，向下）</text>
+  <text x="406" y="122" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">f₂ = V_f·ρ·g　　（浮力，向上）</text>
+  <text x="406" y="142" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">f₃ = ξ·A_f·ρv²/2（阻力，向上）</text>
+  <text x="406" y="166" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">f₁ − f₂ − f₃ = 0 → Δp 不随流量变</text>
+  <text x="406" y="190" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">q_v = α·A₀·√(2gV_f(ρ_f−ρ)/(A_fρ))</text>
+  <text x="406" y="210" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">A₀ ≈ π·D₀·h·tanφ → q_v ∝ h</text>
+  <text x="406" y="234" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">改量程 = 换转子材料改 ρ_f</text>
+  <text x="406" y="254" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">q_新/q_旧 = √((ρ_f新−ρ)/(ρ_f旧−ρ))</text>
+
+  <rect x="20" y="284" width="640" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="306" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">必须垂直安装、流体自下而上；量程扩大 → 灵敏度降低，量程缩小 → 灵敏度提高</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg viewBox="0 0 680 306" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="孔板流出系数随雷诺数变化曲线族与直管段要求">
+  <text x="20" y="22" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">孔板流出系数 C 与雷诺数 Re_D 的关系（角接取压，Reader-Harris 方程）</text>
+
+  <!-- ISO 5167 适用区底色 -->
+  <rect x="111.6" y="48" width="243.4" height="200" fill="var(--fig-fill2)"/>
+  <!-- 层流 / 过渡区底色 -->
+  <rect x="60" y="48" width="23.8" height="200" fill="var(--fig-fill)"/>
+  <rect x="83.8" y="48" width="20.6" height="200" fill="var(--fig-line)"/>
+
+  <!-- 网格 -->
+  <line x1="60" y1="223" x2="355" y2="223" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="173" x2="355" y2="173" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="123" x2="355" y2="123" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="73" x2="355" y2="73" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="133.8" y1="48" x2="133.8" y2="248" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="207.5" y1="48" x2="207.5" y2="248" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="281.3" y1="48" x2="281.3" y2="248" stroke="var(--fig-line)" stroke-width="1"/>
+
+  <!-- ISO 适用区边界 -->
+  <line x1="111.6" y1="48" x2="111.6" y2="248" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="48" x2="60" y2="248" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="60" y1="248" x2="355" y2="248" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 刻度文字 -->
+  <text x="54" y="227" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.60</text>
+  <text x="54" y="177" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.64</text>
+  <text x="54" y="127" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.68</text>
+  <text x="54" y="77" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.72</text>
+  <text x="60" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10³</text>
+  <text x="133.8" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10⁴</text>
+  <text x="207.5" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10⁵</text>
+  <text x="281.3" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10⁶</text>
+  <text x="355" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10⁷</text>
+  <text x="207.5" y="280" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">雷诺数 Re_D = ρvD/μ（对数坐标）</text>
+  <text x="24" y="148" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)" transform="rotate(-90 24 148)">流出系数 C</text>
+
+  <!-- 分区标注 -->
+  <text x="71.9" y="148" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)" transform="rotate(-90 71.9 148)">层流</text>
+  <text x="94.1" y="148" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)" transform="rotate(-90 94.1 148)">过渡</text>
+  <text x="180" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">湍流区</text>
+  <text x="233" y="64" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">ISO 5167 适用区：Re_D ≥ 5000</text>
+
+  <!-- β=0.3 外推段（虚线，方程不适用） -->
+  <path d="M82.2 198.3 L95.2 204.5 L104.4 207.9 L111.6 210.1" fill="none" stroke="var(--fig-accent2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- β=0.3 有效段 -->
+  <path d="M111.6 210.1 L133.8 215.1 L155.9 218.1 L185.3 220.5 L207.5 221.6 L229.7 222.3 L259.1 222.9 L281.3 223.1 L303.5 223.3 L332.8 223.4 L355 223.5" fill="none" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="360" y="227" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">β=0.3</text>
+
+  <!-- β=0.5 外推段 -->
+  <path d="M82.2 154.4 L95.2 168.4 L104.4 175.8 L111.6 180.5" fill="none" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- β=0.5 有效段 -->
+  <path d="M111.6 180.5 L133.8 191.1 L155.9 197.5 L185.3 202.6 L207.5 205.0 L229.7 206.5 L259.1 208.0 L281.3 208.8 L303.5 209.3 L332.8 209.8 L355 210.0" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="360" y="214" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">β=0.5</text>
+
+  <!-- β=0.7 外推段 -->
+  <path d="M82.2 58.1 L95.2 92.1 L104.4 109.6 L111.6 120.6" fill="none" stroke="var(--fig-ink)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- β=0.7 有效段 -->
+  <path d="M111.6 120.6 L133.8 144.3 L155.9 158.3 L185.3 169.3 L207.5 174.4 L229.7 178.0 L259.1 181.5 L281.3 183.4 L303.5 184.8 L332.8 186.3 L355 187.1" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="360" y="191" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">β=0.7</text>
+
+  <text x="120" y="100" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">虚线＝方程外推（不可用）</text>
+
+  <!-- 右侧：直管段要求 -->
+  <text x="415" y="52" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">直管段要求（量级）</text>
+
+  <!-- 上游尺寸线 -->
+  <line x1="420" y1="78" x2="585" y2="78" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="420" y1="73" x2="420" y2="83" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="585" y1="73" x2="585" y2="83" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="502" y="70" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">上游 7D ~ 50D</text>
+
+  <!-- 管道 -->
+  <rect x="420" y="112" width="240" height="46" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <!-- 孔板 -->
+  <rect x="583" y="112" width="4" height="13" fill="var(--fig-ink)"/>
+  <rect x="583" y="145" width="4" height="13" fill="var(--fig-ink)"/>
+  <!-- 流动方向 -->
+  <line x1="434" y1="135" x2="566" y2="135" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M572 135 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <!-- 取压口 -->
+  <line x1="572" y1="112" x2="572" y2="100" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <text x="566" y="97" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">p₁</text>
+  <line x1="598" y1="112" x2="598" y2="100" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <text x="604" y="97" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">p₂</text>
+  <text x="585" y="176" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">孔板 β=d/D</text>
+
+  <!-- 下游尺寸线 -->
+  <line x1="589" y1="190" x2="660" y2="190" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="589" y1="185" x2="589" y2="195" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="660" y1="185" x2="660" y2="195" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="624" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">下游 2D~4D</text>
+
+  <text x="415" y="232" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">上游长度按阻力件类型与 β 查表</text>
+  <text x="415" y="250" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">β 越大、阻力件越强 → 要求越长</text>
+  <text x="415" y="268" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">不足 → 极限相对误差附加 ±5%</text>
+  <text x="415" y="286" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">管内径 D ≥ 50 mm，恒定截面圆管</text>
+</svg>

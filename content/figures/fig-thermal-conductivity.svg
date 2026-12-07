@@ -1,0 +1,70 @@
+<svg viewBox="0 0 680 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="热导式气体分析仪：热导池、惠斯通电桥与信号链">
+  <rect x="12" y="12" width="396" height="180" rx="8" fill="none" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <rect x="20" y="24" width="180" height="162" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="110" y="44" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">测量气室</text>
+  <rect x="55" y="58" width="50" height="108" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="80" y1="66" x2="80" y2="158" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="22" y1="150" x2="53" y2="150" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M53 150 l-10 -5 v10 z" fill="var(--fig-ink2)"/>
+  <line x1="53" y1="72" x2="22" y2="72" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M22 72 l10 -5 v10 z" fill="var(--fig-ink2)"/>
+  <text x="24" y="142" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">进气</text>
+  <text x="24" y="64" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">出气</text>
+  <text x="115" y="100" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热丝</text>
+  <text x="115" y="118" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R_m</text>
+  <text x="115" y="136" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">测量臂</text>
+
+  <rect x="220" y="24" width="180" height="162" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="310" y="44" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">参比气室</text>
+  <rect x="255" y="58" width="50" height="108" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="280" y1="66" x2="280" y2="158" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="222" y1="150" x2="253" y2="150" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M253 150 l-10 -5 v10 z" fill="var(--fig-ink2)"/>
+  <line x1="253" y1="72" x2="222" y2="72" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M222 72 l10 -5 v10 z" fill="var(--fig-ink2)"/>
+  <text x="224" y="142" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">进气</text>
+  <text x="224" y="64" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">出气</text>
+  <text x="315" y="100" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热丝</text>
+  <text x="315" y="118" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R_a</text>
+  <text x="315" y="136" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">参比臂</text>
+  <text x="315" y="156" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">封入下限气样</text>
+
+  <text x="210" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">热导池：四个气室装在同一金属体上，壁温一致</text>
+
+  <text x="545" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">测量电桥（惠斯通）</text>
+  <text x="545" y="45" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">稳压电源 E</text>
+  <line x1="470" y1="55" x2="620" y2="55" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="470" y1="165" x2="620" y2="165" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="470" y1="55" x2="470" y2="165" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="620" y1="55" x2="620" y2="165" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="463" y="66" width="14" height="32" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="463" y="122" width="14" height="32" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="613" y="66" width="14" height="32" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="613" y="122" width="14" height="32" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="455" y="86" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_m</text>
+  <text x="455" y="142" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_1</text>
+  <text x="635" y="86" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_a</text>
+  <text x="635" y="142" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_2</text>
+  <line x1="470" y1="110" x2="620" y2="110" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="620" y1="110" x2="655" y2="110" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M655 110 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="640" y="104" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">ΔU</text>
+
+  <rect x="20" y="222" width="130" height="40" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="85" y="247" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">成分 C</text>
+  <line x1="150" y1="242" x2="168" y2="242" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M168 242 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="170" y="222" width="130" height="40" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="235" y="247" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">热导率 λ</text>
+  <line x1="300" y1="242" x2="318" y2="242" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M318 242 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="320" y="222" width="140" height="40" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="390" y="247" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">热丝阻值 R_n</text>
+  <line x1="460" y1="242" x2="478" y2="242" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M478 242 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="480" y="222" width="180" height="40" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="570" y="247" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">电桥输出 ΔU</text>
+
+  <text x="340" y="292" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">λ↑ → 散热好 → 热丝温度↓ → R_n↓ → ΔU 变化（单调反比）</text>
+</svg>

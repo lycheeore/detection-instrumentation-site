@@ -1,0 +1,102 @@
+<svg viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="六类流量计对比矩阵">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">流量计对比矩阵：接触性 · 压损 · 量程比 · 适用介质</text>
+
+  <rect x="20" y="40" width="110" height="36" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <rect x="130" y="40" width="110" height="36" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <rect x="240" y="40" width="100" height="36" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <rect x="340" y="40" width="100" height="36" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <rect x="440" y="40" width="220" height="36" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="75" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">仪表</text>
+  <text x="185" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">接触介质</text>
+  <text x="290" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">压损</text>
+  <text x="390" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">量程比</text>
+  <text x="550" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">适用介质 / 限制</text>
+
+  <rect x="20" y="76" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="76" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="76" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="76" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="76" width="220" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="99" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">节流式</text>
+  <text x="185" y="99" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="99" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">大</text>
+  <text x="390" y="99" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">3:1</text>
+  <text x="550" y="99" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">清洁流体；气体/液体/蒸汽</text>
+
+  <rect x="20" y="112" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="112" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="112" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="112" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="112" width="220" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">转子</text>
+  <text x="185" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">小且恒定</text>
+  <text x="390" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10:1</text>
+  <text x="550" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">中小管径、中小流量；须垂直</text>
+
+  <rect x="20" y="148" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="148" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="148" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="148" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="148" width="220" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="171" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">涡街</text>
+  <text x="185" y="171" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="171" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">小</text>
+  <text x="390" y="171" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">30:1</text>
+  <text x="550" y="171" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">气体/液体/蒸汽；上游禁设调节阀</text>
+
+  <rect x="20" y="184" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="184" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="184" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="184" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="184" width="220" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">电磁</text>
+  <text x="185" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">无</text>
+  <text x="390" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10:1~100:1</text>
+  <text x="550" y="207" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">仅导电液体；不测气体/蒸汽/油品</text>
+
+  <rect x="20" y="220" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="220" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="220" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="220" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="220" width="220" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="243" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">椭圆齿轮</text>
+  <text x="185" y="243" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="243" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">中</text>
+  <text x="390" y="243" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10:1</text>
+  <text x="550" y="243" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">高粘度；清洁度要求最高</text>
+
+  <rect x="20" y="256" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="256" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="256" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="256" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="256" width="220" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="279" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">腰轮</text>
+  <text x="185" y="279" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="279" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">&lt;0.02 MPa</text>
+  <text x="390" y="279" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">—</text>
+  <text x="550" y="279" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">极高粘度；可含微小颗粒</text>
+
+  <rect x="20" y="292" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="292" width="110" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="292" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="292" width="100" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="292" width="220" height="36" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="315" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">涡轮</text>
+  <text x="185" y="315" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接触</text>
+  <text x="290" y="315" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">&lt;25 kPa</text>
+  <text x="390" y="315" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">10~20:1</text>
+  <text x="550" y="315" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">低粘度洁净；只能水平、须过滤</text>
+
+  <rect x="20" y="328" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="130" y="328" width="110" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="240" y="328" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="340" y="328" width="100" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <rect x="440" y="328" width="220" height="36" fill="var(--fig-bg)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="75" y="351" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">超声波</text>
+  <text x="185" y="351" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">可非接触</text>
+  <text x="290" y="351" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">无</text>
+  <text x="390" y="351" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">—</text>
+  <text x="550" y="351" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">各种液体；大管径水、河流</text>
+</svg>

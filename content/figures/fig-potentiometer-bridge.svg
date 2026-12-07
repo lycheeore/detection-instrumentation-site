@@ -1,0 +1,79 @@
+<svg viewBox="0 0 680 386" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动平衡电子电位差计测量桥路">
+  <line x1="40" y1="60" x2="665" y2="60" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="40" y1="240" x2="665" y2="240" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="40" y1="60" x2="40" y2="315" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="665" y1="60" x2="665" y2="315" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="40" y1="315" x2="210" y2="315" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="470" y1="315" x2="665" y2="315" stroke="var(--fig-ink)" stroke-width="1.5"/>
+
+  <rect x="210" y="290" width="260" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="340" y="312" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">稳压电源 E = 1 V</text>
+  <text x="340" y="330" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">上支路 I₁ = 4 mA ／ 下支路 I₂ = 2 mA</text>
+
+  <rect x="110" y="50" width="50" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="135" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₄</text>
+  <text x="135" y="88" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">上支路限流电阻</text>
+
+  <rect x="230" y="50" width="150" height="20" rx="3" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="305" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R_np = R_p ∥ R_B ∥ R_M</text>
+
+  <rect x="500" y="50" width="50" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="525" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_G</text>
+  <text x="525" y="88" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">起始电阻</text>
+
+  <line x1="175" y1="60" x2="215" y2="60" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M215 60 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="195" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">I₁ = 4 mA</text>
+
+  <rect x="110" y="230" width="50" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="135" y="222" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₃</text>
+  <text x="135" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">下支路限流电阻</text>
+
+  <rect x="230" y="230" width="50" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="255" y="222" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₂</text>
+  <text x="255" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">桥臂电阻（兼冷端补偿）</text>
+
+  <line x1="175" y1="240" x2="215" y2="240" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M215 240 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="195" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">I₂ = 2 mA</text>
+
+  <line x1="290" y1="70" x2="290" y2="120" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M290 120 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+  <text x="298" y="98" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">a</text>
+
+  <line x1="290" y1="240" x2="290" y2="170" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M290 170 l-5 10 h10 z" fill="var(--fig-accent)"/>
+  <text x="298" y="208" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">b</text>
+
+  <rect x="190" y="120" width="140" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="260" y="142" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">调制解调放大器</text>
+  <text x="260" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">ΔU = U_ab − E_x</text>
+
+  <rect x="55" y="120" width="100" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="105" y="142" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">热电偶</text>
+  <text x="105" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">E_x(t, t₀)</text>
+  <line x1="155" y1="145" x2="188" y2="145" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M188 145 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="171" y="138" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">E_x</text>
+
+  <rect x="390" y="120" width="120" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="450" y="142" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">可逆电机</text>
+  <text x="450" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">正转 / 反转</text>
+  <line x1="330" y1="145" x2="388" y2="145" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M388 145 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="359" y="138" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">ΔU</text>
+
+  <line x1="450" y1="120" x2="450" y2="100" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="450" y1="100" x2="340" y2="100" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="340" y1="100" x2="340" y2="72" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M340 72 l-5 10 h10 z" fill="var(--fig-ink2)"/>
+  <text x="395" y="94" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">机械传动</text>
+
+  <rect x="540" y="120" width="110" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="595" y="142" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">指示 / 记录</text>
+  <text x="595" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">指针位置 = 示值</text>
+  <line x1="510" y1="145" x2="538" y2="145" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M538 145 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+
+  <text x="340" y="366" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">量程 ΔE_M = E_xmax − E_xmin = I₁·R_np；下限由 R_G 与 R₂ 决定</text>
+</svg>

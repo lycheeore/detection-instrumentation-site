@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="塞贝克效应的物理图景：帕尔帖电势、汤姆逊电势与总热电势的组成，右侧为塞贝克系数随温度变化曲线">
+  <defs>
+    <marker id="fig-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-ink)"/>
+    </marker>
+    <marker id="fig-arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-accent)"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 左：热电偶回路 ===== -->
+  <path d="M200 50 H70 V200 H150" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M200 50 H330 V200 H250" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <circle cx="200" cy="50" r="5" fill="var(--fig-accent2)"/>
+  <circle cx="150" cy="200" r="3" fill="var(--fig-ink)"/>
+  <circle cx="250" cy="200" r="3" fill="var(--fig-ink)"/>
+  <line x1="150" y1="200" x2="165" y2="200" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="235" y1="200" x2="250" y2="200" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <rect x="165" y="185" width="70" height="30" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="200" y="205" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">mV</text>
+
+  <text x="200" y="36" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">热端 t</text>
+  <text x="62" y="125" text-anchor="end" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">导体 A</text>
+  <text x="338" y="125" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">导体 B</text>
+
+  <!-- 帕尔帖电势（接点） -->
+  <line x1="200" y1="57" x2="200" y2="72" stroke="var(--fig-accent)" stroke-width="2" marker-end="url(#fig-arrow-accent)"/>
+  <text x="200" y="88" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">帕尔帖电势 e_AB(t)</text>
+  <line x1="150" y1="196" x2="150" y2="184" stroke="var(--fig-accent)" stroke-width="2" marker-end="url(#fig-arrow-accent)"/>
+  <line x1="250" y1="196" x2="250" y2="184" stroke="var(--fig-accent)" stroke-width="2" marker-end="url(#fig-arrow-accent)"/>
+  <text x="200" y="172" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">帕尔帖电势 e_AB(t₀)</text>
+
+  <!-- 汤姆逊电势（导体内部温度梯度） -->
+  <line x1="70" y1="175" x2="70" y2="115" stroke="var(--fig-accent2)" stroke-width="2" marker-end="url(#fig-arrow)"/>
+  <line x1="330" y1="115" x2="330" y2="175" stroke="var(--fig-accent2)" stroke-width="2" marker-end="url(#fig-arrow)"/>
+  <text x="82" y="132" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">汤姆逊电势 ∫σ_A dT</text>
+  <text x="318" y="132" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">∫σ_B dT</text>
+
+  <text x="200" y="236" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">冷端 t₀（两接点同温）</text>
+  <text x="200" y="264" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">E_AB(t,t₀) = e_AB(t) − e_AB(t₀) + ∫(σ_A − σ_B)dT</text>
+
+  <!-- 分隔 -->
+  <line x1="415" y1="40" x2="415" y2="270" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- ===== 右：塞贝克系数 S(T) ===== -->
+  <line x1="450" y1="215" x2="450" y2="62" stroke="var(--fig-ink)" stroke-width="1.5" marker-end="url(#fig-arrow)"/>
+  <line x1="450" y1="215" x2="655" y2="215" stroke="var(--fig-ink)" stroke-width="1.5" marker-end="url(#fig-arrow)"/>
+  <path d="M455 200 Q 540 182 640 78" fill="none" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="455" y1="200" x2="640" y2="142" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="446" y="52" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">S / (μV·℃⁻¹)</text>
+  <text x="645" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">T / ℃</text>
+  <text x="446" y="232" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0</text>
+  <text x="570" y="95" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">K 型 S(T)</text>
+  <text x="560" y="192" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">线性近似</text>
+  <text x="550" y="254" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">S(T) 随温度变化 ⇒ 分度表非线性</text>
+</svg>

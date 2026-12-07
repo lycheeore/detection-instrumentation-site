@@ -1,0 +1,51 @@
+<svg viewBox="0 0 680 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="精度等级双向判据：定级向上取整与选表向下取">
+  <rect x="20" y="16" width="310" height="114" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="175" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">确定精度等级 · 定级</text>
+  <line x1="36" y1="52" x2="314" y2="52" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="36" y="74" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink2)">已知：最大绝对误差 Δmax、量程 L</text>
+  <text x="36" y="96" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink2)">先算：δ引max = Δmax / L × 100%</text>
+  <text x="36" y="118" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">再取：向上靠档（等级数 ≥ 计算值）</text>
+
+  <rect x="350" y="16" width="310" height="114" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="505" y="40" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">选用仪表精度等级 · 选表</text>
+  <line x1="366" y1="52" x2="644" y2="52" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="366" y="74" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink2)">已知：允许测量误差 ε、拟用量程 L</text>
+  <text x="366" y="96" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink2)">先算：δ需 = ε / L × 100%</text>
+  <text x="366" y="118" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">再取：向下靠档（等级数 ≤ 计算值）</text>
+
+  <line x1="370" y1="152" x2="370" y2="240" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <line x1="370" y1="152" x2="411" y2="152" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M420 152 l-9 -4 v8 z" fill="var(--fig-accent)"/>
+  <text x="428" y="156" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">向上取整 → 1.5 级</text>
+
+  <line x1="370" y1="178" x2="344" y2="178" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <path d="M335 178 l9 -4 v8 z" fill="var(--fig-accent2)"/>
+  <text x="326" y="182" text-anchor="end" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent2)">1.0 级 ← 向下取</text>
+
+  <line x1="60" y1="240" x2="612" y2="240" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M620 240 l-9 -4 v8 z" fill="var(--fig-ink)"/>
+
+  <line x1="80" y1="234" x2="80" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="165" y1="234" x2="165" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="250" y1="234" x2="250" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="335" y1="234" x2="335" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="420" y1="234" x2="420" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="505" y1="234" x2="505" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="590" y1="234" x2="590" y2="246" stroke="var(--fig-ink)" stroke-width="1.5"/>
+
+  <circle cx="335" cy="240" r="4" fill="var(--fig-accent2)"/>
+  <circle cx="420" cy="240" r="4" fill="var(--fig-accent)"/>
+  <circle cx="370" cy="240" r="3" fill="var(--fig-ink)"/>
+
+  <text x="80" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.1</text>
+  <text x="165" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.2</text>
+  <text x="250" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.5</text>
+  <text x="335" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">1.0</text>
+  <text x="420" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">1.5</text>
+  <text x="505" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">2.5</text>
+  <text x="590" y="262" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">5.0</text>
+
+  <text x="370" y="282" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">计算值 1.2%</text>
+  <text x="340" y="302" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">标准精度等级档（数值越大，精度越低）</text>
+</svg>

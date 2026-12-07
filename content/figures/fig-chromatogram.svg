@@ -1,0 +1,48 @@
+<svg viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="色谱图：保留时间定性、峰面积定量与分辨率定义">
+  <line x1="60" y1="250" x2="655" y2="250" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M655 250 l-10 -5 v10 z" fill="var(--fig-ink)"/>
+  <line x1="60" y1="250" x2="60" y2="36" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M60 36 l-5 10 h10 z" fill="var(--fig-ink)"/>
+  <text x="66" y="30" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">检测器响应</text>
+  <text x="655" y="268" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">保留时间 t / min</text>
+  <text x="640" y="242" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">基线</text>
+
+  <path d="M160 250 C 190 250, 200 100, 220 100 C 240 100, 250 250, 280 250 Z" fill="var(--fig-fill2)" stroke="none"/>
+  <path d="M160 250 C 190 250, 200 100, 220 100 C 240 100, 250 250, 280 250" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M310 250 C 345 250, 360 60, 380 60 C 400 60, 415 250, 450 250 Z" fill="var(--fig-fill2)" stroke="none"/>
+  <path d="M310 250 C 345 250, 360 60, 380 60 C 400 60, 415 250, 450 250" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <text x="200" y="226" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">A₁</text>
+  <text x="358" y="212" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">A₂</text>
+
+  <line x1="220" y1="100" x2="220" y2="250" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="380" y1="60" x2="380" y2="250" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="220" y="92" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">t_R1</text>
+  <text x="380" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">t_R2</text>
+  <text x="220" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">t_R1</text>
+  <text x="380" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">t_R2</text>
+
+  <line x1="140" y1="100" x2="220" y2="100" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="140" y1="100" x2="140" y2="250" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <path d="M140 100 l-5 10 h10 z" fill="var(--fig-accent)"/>
+  <path d="M140 250 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+  <text x="132" y="180" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">h₁</text>
+
+  <line x1="192" y1="175" x2="248" y2="175" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="192" y1="169" x2="192" y2="181" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <line x1="248" y1="169" x2="248" y2="181" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <text x="186" y="179" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">W₁/₂</text>
+
+  <line x1="160" y1="284" x2="280" y2="284" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="160" y1="278" x2="160" y2="290" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="280" y1="278" x2="280" y2="290" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <text x="220" y="302" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">W₁（峰底宽）</text>
+  <line x1="310" y1="284" x2="450" y2="284" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="310" y1="278" x2="310" y2="290" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="450" y1="278" x2="450" y2="290" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <text x="380" y="302" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">W₂（峰底宽）</text>
+
+  <rect x="120" y="318" width="440" height="34" rx="6" fill="var(--fig-fill)" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="340" y="340" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">分辨率 R = 2(t_R2 − t_R1) / (W₁ + W₂)</text>
+  <text x="340" y="370" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R ≥ 1.5 两峰完全分离；峰面积 A = 1.065·h·W₁/₂</text>
+</svg>

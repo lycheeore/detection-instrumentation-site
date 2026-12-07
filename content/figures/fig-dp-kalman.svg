@@ -1,0 +1,57 @@
+<svg viewBox="0 0 680 428" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="卡尔曼滤波预测与更新两阶段循环">
+  <text x="20" y="22" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">卡尔曼滤波的两阶段循环：预测 → 观测 → 增益 → 更新</text>
+
+  <!-- ① 预测 -->
+  <rect x="40" y="50" width="280" height="84" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="180" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">① 预测（时间更新）</text>
+  <text x="180" y="95" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">状态先验 x⁻ = F·x⁺ + B·u</text>
+  <text x="180" y="117" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">协方差先验 P⁻ = F·P⁺·Fᵀ + Q</text>
+
+  <!-- ② 观测 -->
+  <rect x="360" y="50" width="280" height="84" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="500" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">② 观测（传感器读数）</text>
+  <text x="500" y="95" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">z = H·x + v</text>
+  <text x="500" y="117" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">观测噪声协方差 R</text>
+
+  <!-- ① → ② -->
+  <line x1="320" y1="92" x2="354" y2="92" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M360 92 l-8 -5 v10 z" fill="var(--fig-ink2)"/>
+
+  <!-- ① → ③ -->
+  <line x1="240" y1="134" x2="240" y2="162" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M240 170 l-5 -8 h10 z" fill="var(--fig-ink2)"/>
+  <!-- ② → ③ -->
+  <line x1="400" y1="134" x2="400" y2="162" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <path d="M400 170 l-5 -8 h10 z" fill="var(--fig-accent2)"/>
+
+  <!-- ③ 卡尔曼增益 -->
+  <rect x="200" y="170" width="280" height="64" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="340" y="193" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">③ 卡尔曼增益 K</text>
+  <text x="340" y="217" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">K = P⁻·Hᵀ·(H·P⁻·Hᵀ + R)⁻¹</text>
+
+  <!-- 增益的权衡说明 -->
+  <text x="490" y="196" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">P⁻ 大、R 小 → K 大</text>
+  <text x="490" y="214" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">→ 更信传感器</text>
+  <text x="490" y="232" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">反之 → 更信模型</text>
+
+  <!-- ③ → ④ -->
+  <line x1="470" y1="234" x2="470" y2="254" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M470 262 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <!-- ④ 更新 -->
+  <rect x="360" y="262" width="280" height="84" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="500" y="284" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">④ 更新（量测更新）</text>
+  <text x="500" y="307" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">状态后验 x⁺ = x⁻ + K·(z − H·x⁻)</text>
+  <text x="500" y="329" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">协方差后验 P⁺ = (I − K·H)·P⁻</text>
+
+  <!-- ④ → ① 反馈 -->
+  <line x1="360" y1="304" x2="126" y2="304" stroke="var(--fig-warn)" stroke-width="2"/>
+  <line x1="120" y1="304" x2="120" y2="142" stroke="var(--fig-warn)" stroke-width="2"/>
+  <path d="M120 134 l-5 8 h10 z" fill="var(--fig-warn)"/>
+  <text x="108" y="215" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)" transform="rotate(-90 108 215)">回到预测（下一时刻）</text>
+
+  <!-- 底部说明 -->
+  <text x="40" y="372" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">新息 e = z − H·x⁻（观测与预测之差），是故障检测的检验量</text>
+  <text x="40" y="390" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">协方差演化：预测步 P 增大（+Q），更新步 P 减小（乘 (I−KH)）</text>
+  <text x="40" y="408" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">K → 0：完全信模型；K → I：完全信传感器</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 680 378" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="热电偶测量回路：接触电势、冷端与接入毫伏表的中间导体">
+  <text x="340" y="44" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">测量端 t（热端）</text>
+  <circle cx="340" cy="70" r="9" fill="none" stroke="var(--fig-accent2)" stroke-width="1"/>
+  <circle cx="340" cy="70" r="4" fill="var(--fig-accent2)"/>
+  <text x="356" y="66" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent2)">e_AB(t)</text>
+
+  <line x1="340" y1="70" x2="120" y2="190" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="340" y1="70" x2="560" y2="190" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="170" y="112" text-anchor="end" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-accent)">导体 A</text>
+  <text x="510" y="112" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">导体 B</text>
+
+  <circle cx="120" cy="190" r="4" fill="var(--fig-accent)"/>
+  <circle cx="560" cy="190" r="4" fill="var(--fig-accent)"/>
+  <text x="120" y="176" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">冷端 t₀</text>
+  <text x="560" y="176" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">冷端 t₀</text>
+  <line x1="124" y1="190" x2="556" y2="190" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="340" y="182" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">两接点同温 t₀</text>
+  <text x="340" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">e_BA(t₀)</text>
+
+  <line x1="120" y1="194" x2="120" y2="270" stroke="var(--fig-ink2)" stroke-width="2"/>
+  <line x1="560" y1="194" x2="560" y2="270" stroke="var(--fig-ink2)" stroke-width="2"/>
+  <line x1="120" y1="270" x2="270" y2="270" stroke="var(--fig-ink2)" stroke-width="2"/>
+  <line x1="410" y1="270" x2="560" y2="270" stroke="var(--fig-ink2)" stroke-width="2"/>
+  <rect x="270" y="246" width="140" height="48" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="266" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">毫伏表</text>
+  <text x="340" y="286" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">中间导体 C</text>
+
+  <text x="340" y="320" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">E(t,t₀) = e_AB(t) − e_AB(t₀)</text>
+  <text x="340" y="342" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">温差电势远小于接触电势，忽略</text>
+  <text x="340" y="360" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">热电势只与材料、两端温度有关，与偶丝长短粗细无关</text>
+</svg>

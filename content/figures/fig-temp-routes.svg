@@ -1,0 +1,76 @@
+<svg viewBox="0 0 680 304" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="测温四条路线的物理量转换链">
+  <text x="215" y="26" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">测温方法</text>
+  <text x="390" y="26" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">被转换的物理量</text>
+  <text x="575" y="26" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">输出电参量</text>
+
+  <rect x="16" y="132" width="96" height="60" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="64" y="158" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">被测温度</text>
+  <text x="64" y="178" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">t / ℃</text>
+
+  <line x1="112" y1="162" x2="126" y2="162" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="126" y1="66" x2="126" y2="258" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="126" y1="66" x2="134" y2="66" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M140 66 l-8 -4 v8 z" fill="var(--fig-ink)"/>
+  <line x1="126" y1="130" x2="134" y2="130" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M140 130 l-8 -4 v8 z" fill="var(--fig-ink)"/>
+  <line x1="126" y1="194" x2="134" y2="194" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M140 194 l-8 -4 v8 z" fill="var(--fig-ink)"/>
+  <line x1="126" y1="258" x2="134" y2="258" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M140 258 l-8 -4 v8 z" fill="var(--fig-ink)"/>
+
+  <rect x="140" y="40" width="150" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="215" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">热膨胀式</text>
+  <text x="215" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">玻璃管·压力式·双金属</text>
+  <rect x="310" y="40" width="160" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="390" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">体积膨胀 / 蒸气压 / 弯曲</text>
+  <text x="390" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">宏观长度或角度变化</text>
+  <rect x="490" y="40" width="170" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="575" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">机械位移（就地直读）</text>
+  <text x="575" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">无电参量，不能远传</text>
+  <line x1="290" y1="66" x2="302" y2="66" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M310 66 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+  <line x1="470" y1="66" x2="482" y2="66" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M490 66 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+
+  <rect x="140" y="104" width="150" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="215" y="125" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">热电式</text>
+  <text x="215" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">热电偶 K·E·S·B</text>
+  <rect x="310" y="104" width="160" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="390" y="125" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">接触电势 e_AB(t)</text>
+  <text x="390" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">温差电势忽略</text>
+  <rect x="490" y="104" width="170" height="52" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="575" y="125" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热电势 E(t, t₀)</text>
+  <text x="575" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">mV，需冷端补偿</text>
+  <line x1="290" y1="130" x2="302" y2="130" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M310 130 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+  <line x1="470" y1="130" x2="482" y2="130" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M490 130 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+
+  <rect x="140" y="168" width="150" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="215" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">热电阻式</text>
+  <text x="215" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">铂 Pt100·铜 Cu50</text>
+  <rect x="310" y="168" width="160" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="390" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">电阻率随温度变化</text>
+  <text x="390" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">Rₜ = R₀(1 + αt)</text>
+  <rect x="490" y="168" width="170" height="52" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="575" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">电阻值 Rₜ</text>
+  <text x="575" y="208" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">Ω，需三线制</text>
+  <line x1="290" y1="194" x2="302" y2="194" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M310 194 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+  <line x1="470" y1="194" x2="482" y2="194" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M490 194 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+
+  <rect x="140" y="232" width="150" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="215" y="253" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">辐射式</text>
+  <text x="215" y="272" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">全辐射·亮度·比色</text>
+  <rect x="310" y="232" width="160" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="390" y="253" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">辐射出射度 F(T)</text>
+  <text x="390" y="272" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">黑体 F = σT⁴</text>
+  <rect x="490" y="232" width="170" height="52" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="575" y="253" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">光电池 / 热电堆输出</text>
+  <text x="575" y="272" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">非接触，0~3500 ℃</text>
+  <line x1="290" y1="258" x2="302" y2="258" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M310 258 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+  <line x1="470" y1="258" x2="482" y2="258" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M490 258 l-9 -4.5 v9 z" fill="var(--fig-accent)"/>
+</svg>

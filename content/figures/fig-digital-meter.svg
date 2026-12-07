@@ -1,0 +1,79 @@
+<svg viewBox="0 0 680 402" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数字式仪表五环节信号链">
+  <text x="110" y="14" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">环节</text>
+  <text x="330" y="14" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">信号形态</text>
+  <text x="560" y="14" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">关键关系</text>
+
+  <rect x="20" y="24" width="180" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="110" y="46" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">① 前置放大</text>
+  <text x="110" y="64" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">放大到 A/D 所需电压</text>
+  <line x1="200" y1="49" x2="238" y2="49" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 49 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="240" y="24" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="54" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">模拟 mV（电阻→电压）</text>
+  <line x1="420" y1="49" x2="458" y2="49" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 49 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="560" y="46" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">放大倍数 K</text>
+  <text x="560" y="62" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">= A/D 满量程 ÷ 传感器输出</text>
+
+  <line x1="110" y1="74" x2="110" y2="92" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M110 92 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="20" y="94" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="110" y="116" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">② A/D 转换</text>
+  <text x="110" y="134" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">采样 + 量化（编码）</text>
+  <line x1="200" y1="119" x2="238" y2="119" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 119 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="240" y="94" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="124" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">数字量 N（0～4095）</text>
+  <line x1="420" y1="119" x2="458" y2="119" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 119 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="560" y="116" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">采样 T ≤ 1/(2f_c)</text>
+  <text x="560" y="132" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">量化误差 = ±½ 层</text>
+
+  <line x1="110" y1="144" x2="110" y2="162" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M110 162 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="20" y="164" width="180" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="110" y="186" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">③ 非线性补偿</text>
+  <text x="110" y="204" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">补偿传感器非线性</text>
+  <line x1="200" y1="189" x2="238" y2="189" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 189 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="240" y="164" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="194" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">数字量（已线性化）</text>
+  <line x1="420" y1="189" x2="458" y2="189" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 189 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="560" y="186" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">模拟式：A/D 之前</text>
+  <text x="560" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">数字式：A/D 之后</text>
+
+  <line x1="110" y1="214" x2="110" y2="232" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M110 232 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="20" y="234" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="110" y="256" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">④ 标度变换</text>
+  <text x="110" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">量纲还原</text>
+  <line x1="200" y1="259" x2="238" y2="259" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 259 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="240" y="234" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="264" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">工程量（℃ / MPa）</text>
+  <line x1="420" y1="259" x2="458" y2="259" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 259 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="560" y="256" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">k = 量程 ÷ 满码</text>
+  <text x="560" y="272" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">X = k·N（工程量）</text>
+
+  <line x1="110" y1="284" x2="110" y2="302" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M110 302 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+
+  <rect x="20" y="304" width="180" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="110" y="326" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">⑤ 显示</text>
+  <text x="110" y="344" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">显示接口 + 显示器</text>
+  <line x1="200" y1="329" x2="238" y2="329" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 329 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="240" y="304" width="180" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="334" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">读数 + 其他输出</text>
+  <line x1="420" y1="329" x2="458" y2="329" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 329 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="560" y="326" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">数码显示</text>
+  <text x="560" y="342" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">打印 / 报警 / 通信</text>
+
+  <text x="340" y="382" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">A/D = 采样 + 量化；标度变换 = 量纲还原（系数运算）</text>
+</svg>

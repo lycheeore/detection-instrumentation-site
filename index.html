@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="《检测技术与仪表》学习站：知识体系 · 课程速成 · 拓展深入" />
+    <title>检测技术与仪表 · 学习站</title>
+    <script>
+      // 主题在首屏前定好，避免闪白。读的是学习设置里的 theme（null = 跟随系统）
+      (function () {
+        try {
+          var t = null
+          var raw = localStorage.getItem('dt-config-v2')
+          if (raw) t = (JSON.parse(raw) || {}).theme
+          if (t !== 'light' && t !== 'dark') {
+            t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          }
+          document.documentElement.dataset.theme = t
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

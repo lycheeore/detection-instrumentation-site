@@ -1,0 +1,65 @@
+<svg viewBox="0 0 680 305" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="课程误差体系与 GUM 测量不确定度体系的概念对照图">
+  <defs>
+    <marker id="fig-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-ink)"/>
+    </marker>
+    <marker id="fig-arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-accent)"/>
+    </marker>
+  </defs>
+
+  <!-- 左：课程视角 -->
+  <text x="155" y="30" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">课程视角：真值 + 误差</text>
+  <rect x="85" y="42" width="140" height="30" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="155" y="62" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">真值 X₀（未知）</text>
+  <line x1="155" y1="72" x2="155" y2="90" stroke="var(--fig-ink)" stroke-width="1.5" marker-end="url(#fig-arrow)"/>
+
+  <rect x="85" y="90" width="140" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="155" y="109" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">系统误差</text>
+  <rect x="85" y="124" width="140" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="155" y="143" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">随机误差</text>
+  <rect x="85" y="158" width="140" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="155" y="177" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">粗大误差</text>
+  <line x1="155" y1="186" x2="155" y2="204" stroke="var(--fig-ink)" stroke-width="1.5" marker-end="url(#fig-arrow)"/>
+
+  <rect x="85" y="204" width="140" height="30" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="155" y="224" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">X = X₀ + Δ</text>
+  <rect x="85" y="240" width="140" height="30" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="155" y="260" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">G = Δ_max / L</text>
+  <text x="155" y="287" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">单值 · 保守 · 无概率</text>
+
+  <!-- 右：GUM 视角 -->
+  <text x="525" y="30" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">GUM 视角：结果 ± U</text>
+  <rect x="425" y="42" width="200" height="30" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="525" y="62" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">被测量 Y（真值不可得）</text>
+
+  <rect x="425" y="90" width="200" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="525" y="109" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">B 类评定（非统计）</text>
+  <rect x="425" y="124" width="200" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="525" y="143" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">A 类评定（统计）</text>
+  <rect x="425" y="158" width="200" height="28" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="525" y="177" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">坏值剔除（不入 U）</text>
+  <line x1="525" y1="186" x2="525" y2="204" stroke="var(--fig-ink)" stroke-width="1.5" marker-end="url(#fig-arrow)"/>
+
+  <rect x="425" y="204" width="200" height="30" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="525" y="224" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">u_c = √( Σ u_i² )</text>
+  <rect x="425" y="240" width="200" height="30" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="525" y="260" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">U = k · u_c</text>
+  <text x="525" y="287" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">有概率 · 可合成 · k=2 ≈ 95%</text>
+
+  <!-- 中间：对应关系 -->
+  <line x1="225" y1="57" x2="425" y2="57" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="325" y="51" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">不可直接得到</text>
+
+  <line x1="225" y1="106" x2="425" y2="106" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="325" y="100" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">修正后残余</text>
+
+  <line x1="225" y1="140" x2="425" y2="140" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="325" y="134" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">统计标准差</text>
+
+  <line x1="225" y1="174" x2="425" y2="174" stroke="var(--fig-warn)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="325" y="168" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">不进入 U</text>
+
+  <line x1="225" y1="255" x2="425" y2="255" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="325" y="249" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">等级 → 允差 MPE</text>
+</svg>

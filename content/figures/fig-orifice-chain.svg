@@ -1,0 +1,53 @@
+<svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="节流式流量测量信号链与开方器作用">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">节流式信号链：流量 → 差压 → 电流 →（开方）→ 显示</text>
+
+  <rect x="20" y="60" width="140" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="90" y="84" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">节流元件</text>
+  <text x="90" y="104" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">孔板 / 喷嘴 / 文丘里</text>
+
+  <line x1="160" y1="88" x2="215" y2="88" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M215 88 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="187" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">Δp ∝ q²</text>
+
+  <rect x="215" y="60" width="135" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="282" y="84" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">差压变送器</text>
+  <text x="282" y="104" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">I ∝ Δp（线性）</text>
+
+  <line x1="350" y1="88" x2="400" y2="88" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M400 88 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="375" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">I</text>
+
+  <rect x="400" y="60" width="115" height="56" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="457" y="84" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">开方器</text>
+  <text x="457" y="104" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">√（可选环节）</text>
+
+  <line x1="515" y1="88" x2="565" y2="88" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M565 88 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="540" y="52" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">I ∝ q</text>
+
+  <rect x="565" y="60" width="95" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="612" y="84" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">显示仪表</text>
+  <text x="612" y="104" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">标尺 / 累积</text>
+
+  <text x="20" y="140" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">无开方器：I − 4 ∝ Δp ∝ q²　（标尺平方压缩）</text>
+  <text x="20" y="160" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">有开方器：I − 4 ∝ q　（标尺等分）</text>
+  <text x="20" y="180" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">Δp ↔ q 的换算与开方器无关：q = q_max·√(Δp / Δp_max)</text>
+
+  <rect x="20" y="196" width="310" height="130" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="175" y="218" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">无开方器：标尺按 Δp 刻</text>
+  <line x1="60" y1="306" x2="60" y2="236" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="60" y1="306" x2="300" y2="306" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M60 306 Q 180 306 300 238" fill="none" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="50" y="238" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">I</text>
+  <text x="305" y="320" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">q</text>
+  <text x="88" y="256" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">I ∝ Δp ∝ q²</text>
+
+  <rect x="350" y="196" width="310" height="130" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="505" y="218" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">有开方器：标尺按 q 刻</text>
+  <line x1="390" y1="306" x2="390" y2="236" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="390" y1="306" x2="630" y2="306" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="390" y1="306" x2="630" y2="238" stroke="var(--fig-ok)" stroke-width="2"/>
+  <text x="380" y="238" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">I</text>
+  <text x="635" y="320" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">q</text>
+  <text x="418" y="256" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">I ∝ q（直线）</text>
+</svg>

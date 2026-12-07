@@ -1,0 +1,62 @@
+<svg viewBox="0 0 680 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="测量误差分类树：按性质与按表示方式">
+  <rect x="240" y="14" width="200" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="36" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">测量误差 Δ = X − X₀</text>
+
+  <line x1="340" y1="48" x2="340" y2="59" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="190" y1="59" x2="510" y2="59" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="190" y1="59" x2="190" y2="70" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="510" y1="59" x2="510" y2="70" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+
+  <rect x="60" y="70" width="260" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="190" y="92" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">按性质分类</text>
+  <rect x="380" y="70" width="260" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="510" y="92" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">按表示方式分类</text>
+
+  <path d="M60 87 H44 V270" fill="none" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="44" y1="138" x2="60" y2="138" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="44" y1="182" x2="60" y2="182" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="44" y1="226" x2="60" y2="226" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="44" y1="270" x2="60" y2="270" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+
+  <path d="M380 87 H356 V270" fill="none" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="356" y1="138" x2="380" y2="138" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="356" y1="182" x2="380" y2="182" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="356" y1="226" x2="380" y2="226" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="356" y1="270" x2="380" y2="270" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+
+  <rect x="60" y="120" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="72" y="136" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">系统误差</text>
+  <text x="72" y="150" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">同条件多次：大小符号不变</text>
+
+  <rect x="60" y="164" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="72" y="180" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">随机误差</text>
+  <text x="72" y="194" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">大小符号无规律 · 只能估计</text>
+
+  <rect x="60" y="208" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <text x="72" y="224" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">缓变误差</text>
+  <text x="72" y="238" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">随时间缓慢单调 · 系统误差的特殊情况</text>
+
+  <rect x="60" y="252" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="72" y="268" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">粗大误差</text>
+  <text x="72" y="282" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">明显不合理 · 必须剔除</text>
+
+  <path d="M320 226 H338 V138 H329" fill="none" stroke="var(--fig-accent2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M320 138 l9 -4 v8 z" fill="var(--fig-accent2)"/>
+  <text x="338" y="244" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">特例</text>
+
+  <rect x="380" y="120" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="392" y="136" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">绝对误差 ΔX</text>
+  <text x="392" y="150" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">无分母 · 量纲同被测量</text>
+
+  <rect x="380" y="164" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="392" y="180" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">相对误差 δ</text>
+  <text x="392" y="194" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">分母：真值 X₀</text>
+
+  <rect x="380" y="208" width="260" height="36" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="392" y="224" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">相对百分误差 δ引</text>
+  <text x="392" y="238" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">分母：量程 L</text>
+
+  <rect x="380" y="252" width="260" height="36" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="392" y="268" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">最大相对百分误差 δ引max</text>
+  <text x="392" y="282" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">分母：量程 L · 精度等级判据</text>
+</svg>

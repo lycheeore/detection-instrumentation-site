@@ -1,0 +1,13 @@
+<svg viewBox="0 0 680 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自检示例图">
+  <rect x="20" y="30" width="140" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="90" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">被测量</text>
+  <line x1="160" y1="58" x2="260" y2="58" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M260 58 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="260" y="30" width="140" height="56" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="330" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">敏感元件</text>
+  <text x="210" y="48" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">能量转换</text>
+  <line x1="400" y1="58" x2="500" y2="58" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M500 58 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <rect x="500" y="30" width="160" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="580" y="63" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">电参量输出</text>
+</svg>

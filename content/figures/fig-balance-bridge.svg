@@ -1,0 +1,74 @@
+<svg viewBox="0 0 680 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自动平衡电桥：三线制接法与桥臂电阻">
+  <line x1="200" y1="40" x2="520" y2="40" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="200" y1="400" x2="520" y2="400" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="200" y1="40" x2="200" y2="400" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="520" y1="40" x2="520" y2="400" stroke="var(--fig-ink)" stroke-width="1.5"/>
+
+  <line x1="520" y1="40" x2="630" y2="40" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="630" y1="40" x2="630" y2="150" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="520" y1="400" x2="630" y2="400" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="630" y1="400" x2="630" y2="200" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="590" y="150" width="80" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="630" y="172" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">桥路电源</text>
+  <text x="630" y="190" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">E</text>
+
+  <rect x="185" y="60" width="30" height="40" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="178" y="82" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₄</text>
+  <text x="178" y="97" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">固定桥臂</text>
+
+  <rect x="185" y="118" width="30" height="110" rx="3" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="178" y="143" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">滑线电阻 R_p</text>
+  <text x="178" y="160" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R_p ∥ R_B = 90 Ω</text>
+  <text x="222" y="150" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">r₁</text>
+  <text x="222" y="220" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">r₂</text>
+
+  <rect x="185" y="244" width="30" height="30" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="178" y="264" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₆ 起始电阻</text>
+
+  <rect x="185" y="288" width="30" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="178" y="303" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₁ = 2.5 Ω</text>
+
+  <rect x="185" y="322" width="30" height="30" rx="3" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="178" y="342" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R_t 热电阻</text>
+
+  <rect x="185" y="364" width="30" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="178" y="379" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₁ = 2.5 Ω</text>
+
+  <line x1="215" y1="337" x2="350" y2="337" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <rect x="350" y="327" width="30" height="20" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="380" y1="337" x2="520" y2="337" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <circle cx="520" cy="337" r="3" fill="var(--fig-ink)"/>
+  <text x="365" y="320" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₁ = 2.5 Ω</text>
+
+  <rect x="505" y="60" width="30" height="40" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="542" y="82" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₃</text>
+  <text x="542" y="97" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">固定桥臂</text>
+
+  <rect x="505" y="244" width="30" height="30" rx="3" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="542" y="264" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">R₂</text>
+  <text x="542" y="279" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">桥臂电阻</text>
+
+  <line x1="215" y1="190" x2="520" y2="190" stroke="var(--fig-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="520" cy="190" r="3" fill="var(--fig-ink)"/>
+  <text x="300" y="184" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">U_ab</text>
+  <text x="535" y="194" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">b</text>
+
+  <line x1="120" y1="205" x2="120" y2="190" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="120" y1="190" x2="183" y2="190" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M183 190 l-10 -5 v10 z" fill="var(--fig-ink2)"/>
+  <text x="116" y="182" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">a（滑触点）</text>
+
+  <line x1="360" y1="190" x2="360" y2="203" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M360 203 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+  <rect x="290" y="205" width="140" height="42" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="360" y="223" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">放大器</text>
+  <text x="360" y="239" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">ΔU ≠ 0 → 驱动</text>
+
+  <rect x="60" y="205" width="120" height="42" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="223" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">可逆电机</text>
+  <text x="120" y="239" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">带动滑触点</text>
+  <line x1="290" y1="236" x2="182" y2="236" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M182 236 l10 -5 v10 z" fill="var(--fig-accent)"/>
+
+  <text x="340" y="428" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">三线制：R_t 三根引线各串 R₁ = 2.5 Ω（锰铜补偿），消除引线电阻随温度变化的影响</text>
+</svg>

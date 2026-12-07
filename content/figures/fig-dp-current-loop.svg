@@ -1,0 +1,59 @@
+<svg viewBox="0 0 680 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两线制 4–20 mA 电流回路：24 V 电源、变送器、电缆电阻、250 Ω 负载与 DCS AI 卡">
+  <defs>
+    <marker id="fig-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-ink)"/>
+    </marker>
+    <marker id="fig-arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-accent)"/>
+    </marker>
+  </defs>
+
+  <!-- 24 V 供电 -->
+  <rect x="20" y="110" width="90" height="100" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="65" y="130" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">+</text>
+  <text x="65" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">24 V DC</text>
+  <text x="65" y="180" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">供电</text>
+  <text x="65" y="203" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">−</text>
+
+  <!-- 上母线：+24 V → 变送器 → 电缆 → AI 卡 -->
+  <path d="M65 110 V80 H150" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M350 80 H400" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="400" y="72" width="60" height="16" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M460 80 H490" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 变送器 -->
+  <rect x="150" y="45" width="200" height="70" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="250" y="68" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">变送器（两线制）</text>
+  <text x="250" y="88" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">敏感元件 → 调理 → V/I</text>
+  <text x="250" y="106" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">输出 4 mA – 20 mA</text>
+
+  <!-- DCS AI 卡 -->
+  <rect x="490" y="50" width="170" height="210" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="575" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">DCS AI 卡</text>
+  <path d="M490 80 H560 V120" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="548" y="120" width="24" height="70" rx="3" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M560 190 V240 H490" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="608" y="162" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">R_L = 250 Ω</text>
+  <text x="605" y="190" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">U = 1 V – 5 V</text>
+
+  <!-- 下母线：AI 卡 → 电缆 → 0 V -->
+  <path d="M560 240 H460" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="400" y="232" width="60" height="16" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M400 240 H65 V210" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 电流方向 -->
+  <line x1="95" y1="80" x2="140" y2="80" stroke="var(--fig-accent)" stroke-width="2" marker-end="url(#fig-arrow-accent)"/>
+  <text x="117" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">I</text>
+  <line x1="330" y1="240" x2="280" y2="240" stroke="var(--fig-accent)" stroke-width="2" marker-end="url(#fig-arrow-accent)"/>
+  <text x="305" y="230" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">I</text>
+
+  <!-- 电位与电缆标注 -->
+  <text x="65" y="72" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">+24 V</text>
+  <text x="65" y="258" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0 V</text>
+  <text x="430" y="62" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">电缆 r_c</text>
+  <text x="430" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">电缆 r_c</text>
+  <text x="250" y="135" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">变送器端电压 U_T = 24 V − I·R_L − 2·I·r_c</text>
+
+  <!-- 底部说明 -->
+  <text x="340" y="292" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">回路电流 I = 4 mA – 20 mA（活零点 4 mA）；250 Ω 上电压 U = I·R_L = 1 V – 5 V</text>
+</svg>

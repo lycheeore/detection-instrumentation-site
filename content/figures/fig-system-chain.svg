@@ -1,0 +1,52 @@
+<svg viewBox="0 0 680 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="检测系统五环节信号链与两个过程">
+  <text x="340" y="24" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">能量转换过程</text>
+  <path d="M128 38 V30 H552 V38" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="615" y="24" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent2)">单位比较输出过程</text>
+  <path d="M568 38 V30 H662 V38" fill="none" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+
+  <rect x="18" y="44" width="94" height="56" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="65" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">被测量</text>
+  <text x="65" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">非电量 x</text>
+
+  <rect x="128" y="44" width="94" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="175" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">传感器</text>
+  <text x="175" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">mV · Ω · pF</text>
+
+  <rect x="238" y="44" width="94" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="285" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">信号调理</text>
+  <text x="285" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">放大 · 滤波</text>
+
+  <rect x="348" y="44" width="94" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="395" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">数据采集</text>
+  <text x="395" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">A/D 量化</text>
+
+  <rect x="458" y="44" width="94" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="505" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">信号传输</text>
+  <text x="505" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">4~20 mA</text>
+
+  <rect x="568" y="44" width="94" height="56" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="615" y="66" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">显示记录</text>
+  <text x="615" y="86" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">示值 · 记录</text>
+
+  <line x1="112" y1="72" x2="120" y2="72" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M128 72 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+  <line x1="222" y1="72" x2="230" y2="72" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M238 72 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+  <line x1="332" y1="72" x2="340" y2="72" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M348 72 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+  <line x1="442" y1="72" x2="450" y2="72" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 72 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+  <line x1="552" y1="72" x2="560" y2="72" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M568 72 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+
+  <rect x="128" y="120" width="314" height="56" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="285" y="142" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">稳压电源（动力源）</text>
+  <text x="285" y="162" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">电动 24 V DC / 220 V AC　气动 140 kPa</text>
+
+  <line x1="175" y1="120" x2="175" y2="108" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M175 101 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <line x1="285" y1="120" x2="285" y2="108" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M285 101 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+  <line x1="395" y1="120" x2="395" y2="108" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M395 101 l-4 8 h8 z" fill="var(--fig-ink2)"/>
+</svg>

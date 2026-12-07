@@ -1,0 +1,35 @@
+<svg viewBox="0 0 680 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="敞口容器静压式液位测量">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">敞口容器：压力变送器测表压</text>
+
+  <path d="M60 50 V240 H240 V50" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="61" y="120" width="178" height="119" fill="var(--fig-accent2)" fill-opacity="0.22"/>
+  <line x1="60" y1="120" x2="240" y2="120" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="150" y="112" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">液面（气—液界面）</text>
+  <text x="150" y="185" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">被测液体 ρ</text>
+
+  <text x="150" y="76" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">液面上方 p₀ = 大气压</text>
+  <text x="150" y="94" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">（容器敞口，无气相压力）</text>
+
+  <line x1="40" y1="120" x2="40" y2="240" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="34" y1="120" x2="46" y2="120" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="34" y1="240" x2="46" y2="240" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="30" y="185" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">H</text>
+
+  <line x1="240" y1="240" x2="300" y2="240" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="248" y="258" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">零液位 = 取压点</text>
+
+  <line x1="240" y1="240" x2="300" y2="240" stroke="var(--fig-accent)" stroke-width="2"/>
+  <circle cx="240" cy="240" r="4" fill="var(--fig-accent)"/>
+
+  <rect x="300" y="214" width="170" height="52" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="385" y="236" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">压力变送器</text>
+  <text x="385" y="256" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">测表压 p_B − p₀</text>
+
+  <line x1="470" y1="240" x2="540" y2="240" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M540 240 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="548" y="236" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">4~20 mA</text>
+  <text x="548" y="254" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">H=0 → 4 mA</text>
+
+  <rect x="60" y="274" width="560" height="34" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="296" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">Δp = p_B − p₀ = ρgH　　量程 = ρg·H_max　　Δp₀ = 0 → 无迁移</text>
+</svg>

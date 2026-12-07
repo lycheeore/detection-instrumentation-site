@@ -1,0 +1,54 @@
+<svg viewBox="0 0 680 316" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="软测量四步骤闭环与辅助变量到主导变量的映射">
+  <rect x="20" y="30" width="180" height="90" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="110" y="55" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">辅助变量（易测）</text>
+  <text x="110" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">温度 / 压力 / 流量</text>
+  <text x="110" y="98" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">pH / 溶氧 / 尾气</text>
+
+  <line x1="200" y1="75" x2="248" y2="75" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M248 75 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="224" y="67" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">输入</text>
+
+  <rect x="250" y="30" width="180" height="90" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="340" y="55" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">软测量模型</text>
+  <text x="340" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">机理式 / 数据驱动</text>
+  <text x="340" y="100" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-accent)">X = f(u₁, u₂, …)</text>
+
+  <line x1="430" y1="75" x2="478" y2="75" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M478 75 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="454" y="67" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">估计</text>
+
+  <rect x="480" y="30" width="180" height="90" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="570" y="55" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">主导变量（难测）</text>
+  <text x="570" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">菌体浓度 / 出口浓度</text>
+  <text x="570" y="98" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">在线估计值</text>
+
+  <rect x="20" y="180" width="150" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="95" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">① 辅助变量选择</text>
+  <text x="95" y="220" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">位置·数目·自由度</text>
+  <line x1="170" y1="205" x2="183" y2="205" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M183 205 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+
+  <rect x="185" y="180" width="150" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="260" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">② 数据采集处理</text>
+  <text x="260" y="220" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">采集·对齐·滤波</text>
+  <line x1="335" y1="205" x2="348" y2="205" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M348 205 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+
+  <rect x="350" y="180" width="150" height="50" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="425" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">③ 模型建立（核心）</text>
+  <text x="425" y="220" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">机理式 / 数据驱动</text>
+  <line x1="500" y1="205" x2="513" y2="205" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M513 205 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+
+  <rect x="515" y="180" width="150" height="50" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="590" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">④ 模型校正</text>
+  <text x="590" y="220" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">偏差修正·参数更新</text>
+
+  <line x1="590" y1="230" x2="590" y2="265" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="590" y1="265" x2="425" y2="265" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="425" y1="265" x2="425" y2="232" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M425 232 l-5 10 h10 z" fill="var(--fig-ink2)"/>
+  <text x="508" y="258" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">校正参数回写</text>
+
+  <text x="340" y="296" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">输出是估计值，不是直接测量值；模型准确度决定软测量准确度</text>
+</svg>

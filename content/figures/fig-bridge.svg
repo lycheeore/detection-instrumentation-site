@@ -1,0 +1,103 @@
+<svg viewBox="0 0 680 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="不平衡电桥的单臂、双臂、四臂接法对比">
+  <rect x="10" y="14" width="210" height="286" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="115" y="34" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">单臂工作</text>
+  <text x="115" y="50" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">+ E</text>
+  <line x1="115" y1="54" x2="115" y2="66" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="115" y1="158" x2="115" y2="174" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="115" y="186" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">−</text>
+
+  <line x1="115" y1="66" x2="69" y2="112" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="115" y1="66" x2="161" y2="112" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="69" y1="112" x2="115" y2="158" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="161" y1="112" x2="115" y2="158" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="82" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" transform="rotate(-45 92 89)"/>
+  <rect x="128" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5" transform="rotate(45 138 89)"/>
+  <rect x="82" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5" transform="rotate(45 92 135)"/>
+  <rect x="128" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5" transform="rotate(-45 138 135)"/>
+
+  <text x="88" y="70" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁</text>
+  <text x="142" y="70" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₂</text>
+  <text x="88" y="166" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₃</text>
+  <text x="142" y="166" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₄</text>
+
+  <line x1="69" y1="112" x2="45" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="161" y1="112" x2="185" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <circle cx="69" cy="112" r="3" fill="var(--fig-ink)"/>
+  <circle cx="161" cy="112" r="3" fill="var(--fig-ink)"/>
+  <text x="41" y="116" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo+</text>
+  <text x="189" y="116" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo−</text>
+
+  <text x="26" y="200" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁ = R + ΔR（工作臂）</text>
+  <text x="26" y="218" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₂ = R₃ = R₄ = R（固定臂）</text>
+  <text x="26" y="236" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">只有一个桥臂感受被测量</text>
+  <text x="115" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">灵敏度 ×1</text>
+  <text x="115" y="290" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">非线性最大</text>
+
+  <rect x="235" y="14" width="210" height="286" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="340" y="34" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">双臂工作</text>
+  <text x="340" y="50" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">+ E</text>
+  <line x1="340" y1="54" x2="340" y2="66" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="340" y1="158" x2="340" y2="174" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="340" y="186" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">−</text>
+
+  <line x1="340" y1="66" x2="294" y2="112" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="340" y1="66" x2="386" y2="112" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="294" y1="112" x2="340" y2="158" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="386" y1="112" x2="340" y2="158" stroke="var(--fig-ink)" stroke-width="2"/>
+  <rect x="307" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" transform="rotate(-45 317 89)"/>
+  <rect x="353" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="1.5" transform="rotate(45 363 89)"/>
+  <rect x="307" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5" transform="rotate(45 317 135)"/>
+  <rect x="353" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5" transform="rotate(-45 363 135)"/>
+
+  <text x="313" y="70" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁</text>
+  <text x="367" y="70" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">R₂</text>
+  <text x="313" y="166" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₃</text>
+  <text x="367" y="166" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">R₄</text>
+
+  <line x1="294" y1="112" x2="270" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="386" y1="112" x2="410" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <circle cx="294" cy="112" r="3" fill="var(--fig-ink)"/>
+  <circle cx="386" cy="112" r="3" fill="var(--fig-ink)"/>
+  <text x="266" y="116" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo+</text>
+  <text x="414" y="116" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo−</text>
+
+  <text x="251" y="200" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁ = R + ΔR</text>
+  <text x="251" y="218" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">R₂ = R − ΔR</text>
+  <text x="251" y="236" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">相邻两臂一增一减</text>
+  <text x="340" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">灵敏度 ×2</text>
+  <text x="340" y="290" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">非线性减小</text>
+
+  <rect x="460" y="14" width="210" height="286" rx="6" fill="var(--fig-fill)" stroke="var(--fig-line)" stroke-width="1"/>
+  <text x="565" y="34" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">四臂工作</text>
+  <text x="565" y="50" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">+ E</text>
+  <line x1="565" y1="54" x2="565" y2="66" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="565" y1="158" x2="565" y2="174" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="565" y="186" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">−</text>
+
+  <line x1="565" y1="66" x2="519" y2="112" stroke="var(--fig-accent)" stroke-width="2"/>
+  <line x1="565" y1="66" x2="611" y2="112" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="519" y1="112" x2="565" y2="158" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <line x1="611" y1="112" x2="565" y2="158" stroke="var(--fig-accent)" stroke-width="2"/>
+  <rect x="532" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" transform="rotate(-45 542 89)"/>
+  <rect x="578" y="84" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="1.5" transform="rotate(45 588 89)"/>
+  <rect x="532" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent2)" stroke-width="1.5" transform="rotate(45 542 135)"/>
+  <rect x="578" y="130" width="20" height="10" rx="2" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="1.5" transform="rotate(-45 588 135)"/>
+
+  <text x="538" y="70" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁</text>
+  <text x="592" y="70" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">R₂</text>
+  <text x="538" y="166" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">R₃</text>
+  <text x="592" y="166" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₄</text>
+
+  <line x1="519" y1="112" x2="495" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="611" y1="112" x2="635" y2="112" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <circle cx="519" cy="112" r="3" fill="var(--fig-ink)"/>
+  <circle cx="611" cy="112" r="3" fill="var(--fig-ink)"/>
+  <text x="491" y="116" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo+</text>
+  <text x="639" y="116" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Uo−</text>
+
+  <text x="476" y="200" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">R₁ = R₄ = R + ΔR</text>
+  <text x="476" y="218" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">R₂ = R₃ = R − ΔR</text>
+  <text x="476" y="236" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">四个桥臂全部工作</text>
+  <text x="565" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">灵敏度 ×4</text>
+  <text x="565" y="290" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">非线性最小</text>
+</svg>

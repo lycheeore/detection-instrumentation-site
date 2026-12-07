@@ -1,0 +1,81 @@
+<svg viewBox="0 0 680 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="软测量系统架构：离线训练与在线推理两条路径">
+  <text x="20" y="22" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">软测量系统架构：离线训练与在线推理</text>
+
+  <!-- 现场辅助变量 -->
+  <rect x="40" y="44" width="600" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="67" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">现场可测辅助变量：温度 T · 压力 p · 流量 q · pH · 溶氧 DO · 搅拌功率</text>
+
+  <line x1="340" y1="80" x2="340" y2="98" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M340 104 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+  <text x="352" y="96" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">4~20 mA / 现场总线</text>
+
+  <!-- 采集与预处理 -->
+  <rect x="40" y="104" width="600" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="127" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">数据采集与预处理：时间对齐 · 3σ 剔野 · 滤波 · 归一化</text>
+
+  <!-- 分叉 -->
+  <line x1="340" y1="140" x2="340" y2="150" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="180" y1="150" x2="500" y2="150" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <line x1="180" y1="150" x2="180" y2="162" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M180 168 l-5 -8 h10 z" fill="var(--fig-ink2)"/>
+  <line x1="500" y1="150" x2="500" y2="162" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M500 168 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+  <text x="120" y="158" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">离线训练</text>
+  <text x="512" y="158" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">在线推理</text>
+
+  <!-- 离线：历史数据 -->
+  <rect x="40" y="168" width="280" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="180" y="191" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">历史数据 + 实验室化验值 y（标签）</text>
+  <line x1="180" y1="204" x2="180" y2="222" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M180 228 l-5 -8 h10 z" fill="var(--fig-ink2)"/>
+
+  <!-- 离线：训练 -->
+  <rect x="40" y="228" width="280" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="180" y="251" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">训练：PLS / 神经网络 / 最小二乘</text>
+  <line x1="180" y1="264" x2="180" y2="282" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M180 288 l-5 -8 h10 z" fill="var(--fig-ink2)"/>
+
+  <!-- 离线：模型参数 -->
+  <rect x="40" y="288" width="280" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="180" y="311" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">模型参数 θ</text>
+
+  <!-- 参数下发 -->
+  <line x1="320" y1="306" x2="354" y2="306" stroke="var(--fig-ink2)" stroke-width="1.5"/>
+  <path d="M360 306 l-8 -5 v10 z" fill="var(--fig-ink2)"/>
+
+  <!-- 在线：实时数据窗口 -->
+  <rect x="360" y="168" width="280" height="36" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="500" y="191" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">实时数据窗口</text>
+  <line x1="500" y1="204" x2="500" y2="222" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M500 228 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <!-- 软测量模型 -->
+  <rect x="360" y="228" width="280" height="104" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="500" y="247" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">软测量模型</text>
+  <rect x="372" y="258" width="116" height="46" rx="4" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="430" y="286" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">机理模型</text>
+  <text x="500" y="286" text-anchor="middle" font-family="var(--fig-font)" font-size="15" fill="var(--fig-ink)">+</text>
+  <rect x="512" y="258" width="116" height="46" rx="4" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="570" y="286" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">数据驱动残差</text>
+  <text x="500" y="323" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">ŷ = f机理(x) + g残差(x)</text>
+
+  <line x1="500" y1="332" x2="500" y2="346" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M500 352 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <!-- 估计值 -->
+  <rect x="360" y="352" width="280" height="36" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="500" y="375" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">主导变量估计值 ŷ（难测）</text>
+  <line x1="500" y1="388" x2="500" y2="406" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M500 412 l-5 -8 h10 z" fill="var(--fig-accent)"/>
+
+  <!-- 对比 -->
+  <rect x="360" y="412" width="280" height="36" rx="6" fill="var(--fig-fill)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="500" y="435" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">与实验室化验值 y 对比：e = y − ŷ</text>
+
+  <!-- 校正反馈 -->
+  <line x1="360" y1="430" x2="186" y2="430" stroke="var(--fig-warn)" stroke-width="2"/>
+  <path d="M180 430 l8 -5 v10 z" fill="var(--fig-warn)"/>
+  <line x1="180" y1="430" x2="180" y2="330" stroke="var(--fig-warn)" stroke-width="2"/>
+  <path d="M180 324 l-5 8 h10 z" fill="var(--fig-warn)"/>
+  <text x="270" y="424" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">化验值 y（滞后）反馈校正</text>
+</svg>

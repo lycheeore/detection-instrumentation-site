@@ -1,0 +1,88 @@
+<svg viewBox="0 0 680 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="范第姆特曲线与色谱分离度定义">
+  <text x="20" y="22" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">范第姆特曲线：塔板高度 H 与载气线速度 u 的关系</text>
+  <text x="20" y="40" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">示例数据（填充柱量级）：A = 0.30 mm，B = 3.0 mm²/s，C = 0.0040 s</text>
+
+  <!-- 网格 -->
+  <line x1="60" y1="220" x2="380" y2="220" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="180" x2="380" y2="180" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="140" x2="380" y2="140" stroke="var(--fig-line)" stroke-width="1"/>
+  <line x1="60" y1="100" x2="380" y2="100" stroke="var(--fig-line)" stroke-width="1"/>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="60" x2="60" y2="260" stroke="var(--fig-ink)" stroke-width="2"/>
+  <line x1="60" y1="260" x2="380" y2="260" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 刻度文字 -->
+  <text x="54" y="264" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0</text>
+  <text x="54" y="224" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.2</text>
+  <text x="54" y="184" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.4</text>
+  <text x="54" y="144" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.6</text>
+  <text x="54" y="104" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0.8</text>
+  <text x="54" y="64" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">1.0</text>
+  <text x="60" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0</text>
+  <text x="124" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">20</text>
+  <text x="188" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">40</text>
+  <text x="252" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">60</text>
+  <text x="316" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">80</text>
+  <text x="380" y="274" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">100</text>
+  <text x="220" y="292" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">载气线速度 u (mm/s)</text>
+  <text x="24" y="160" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)" transform="rotate(-90 24 160)">塔板高度 H (mm)</text>
+
+  <!-- 图例 -->
+  <line x1="175" y1="68" x2="195" y2="68" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="200" y="72" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">合成 H = A + B/u + C·u</text>
+  <line x1="175" y1="82" x2="195" y2="82" stroke="var(--fig-ok)" stroke-width="1.5"/>
+  <text x="200" y="86" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">A 涡流扩散项</text>
+  <line x1="175" y1="96" x2="195" y2="96" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="200" y="100" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">B/u 纵向扩散项</text>
+  <line x1="175" y1="110" x2="195" y2="110" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <text x="200" y="114" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">C·u 传质阻力项</text>
+
+  <!-- A 项 -->
+  <line x1="60" y1="200" x2="380" y2="200" stroke="var(--fig-ok)" stroke-width="1.5"/>
+  <!-- B/u 项 -->
+  <path d="M76 140 L92 200 L124 230 L188 245 L252 250 L316 252.5 L380 254" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <!-- C·u 项 -->
+  <path d="M76 256 L92 252 L124 244 L188 228 L252 212 L316 196 L380 180" fill="none" stroke="var(--fig-accent2)" stroke-width="1.5"/>
+  <!-- 合成曲线 -->
+  <path d="M76 76 L92 132 L108 148 L124 154 L147.6 156.2 L156 156 L188 153 L220 148 L252 142 L316 128.5 L380 114" fill="none" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 最佳流速点 -->
+  <line x1="147.6" y1="260" x2="147.6" y2="156.2" stroke="var(--fig-warn)" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="147.6" cy="156.2" r="3.5" fill="var(--fig-warn)"/>
+  <text x="155" y="177" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">u_opt = √(B/C) ≈ 27 mm/s</text>
+  <text x="155" y="193" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">H_min ≈ 0.52 mm</text>
+
+  <!-- 右侧：分离度定义 -->
+  <text x="415" y="52" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">分离度 R 的定义</text>
+
+  <text x="492" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">tR₁</text>
+  <text x="577" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">tR₂</text>
+  <text x="534" y="92" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">ΔtR</text>
+  <line x1="494" y1="98" x2="575" y2="98" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <path d="M494 98 l8 -4 v8 z" fill="var(--fig-accent)"/>
+  <path d="M575 98 l-8 -4 v8 z" fill="var(--fig-accent)"/>
+  <line x1="492" y1="118" x2="492" y2="102" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="577" y1="114" x2="577" y2="102" stroke="var(--fig-ink2)" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- 基线 -->
+  <line x1="420" y1="218" x2="660" y2="218" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="655" y="212" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">基线</text>
+
+  <!-- 两个色谱峰 -->
+  <path d="M452 218 C 468 218, 480 118, 492 118 C 504 118, 516 218, 532 218" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M537 218 C 553 218, 565 114, 577 114 C 589 114, 601 218, 617 218" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+
+  <!-- 峰宽尺寸线 -->
+  <line x1="452" y1="232" x2="532" y2="232" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="452" y1="227" x2="452" y2="237" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="532" y1="227" x2="532" y2="237" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="492" y="248" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">W₁</text>
+  <line x1="537" y1="232" x2="617" y2="232" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="537" y1="227" x2="537" y2="237" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <line x1="617" y1="227" x2="617" y2="237" stroke="var(--fig-ink2)" stroke-width="1"/>
+  <text x="577" y="248" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">W₂</text>
+
+  <text x="415" y="270" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">R = 2(tR₂ − tR₁) / (W₁ + W₂)</text>
+  <text x="415" y="288" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">判据 R ≥ 1.5（本图 R ≈ 1.06）</text>
+</svg>

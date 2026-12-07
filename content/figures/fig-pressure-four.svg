@@ -1,0 +1,39 @@
+<svg viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="绝对压力、表压力、真空度、差压四种表述的关系">
+  <text x="120" y="26" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">绝对压力 Pa</text>
+  <line x1="120" y1="36" x2="120" y2="296" stroke="var(--fig-ink)" stroke-width="2"/>
+  <path d="M120 30 l-5 10 h10 z" fill="var(--fig-ink)"/>
+  <circle cx="120" cy="296" r="4" fill="var(--fig-ink)"/>
+  <text x="132" y="300" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">0（绝对真空）</text>
+
+  <line x1="120" y1="166" x2="650" y2="166" stroke="var(--fig-ink2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="132" y="160" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">大气压 P₀（共同零点）</text>
+
+  <circle cx="120" cy="86" r="4.5" fill="var(--fig-accent2)"/>
+  <text x="132" y="90" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Pa₁</text>
+  <circle cx="120" cy="236" r="4.5" fill="var(--fig-accent2)"/>
+  <text x="132" y="240" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">Pa₂</text>
+
+  <line x1="120" y1="86" x2="280" y2="86" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="280" y1="166" x2="280" y2="96" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M280 88 l-5 10 h10 z" fill="var(--fig-accent)"/>
+  <text x="292" y="122" text-anchor="start" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">表压 P = Pa₁ − P₀</text>
+  <text x="292" y="142" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">P &gt; 0，正压区</text>
+
+  <line x1="120" y1="236" x2="280" y2="236" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="280" y1="166" x2="280" y2="226" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M280 234 l-5 -10 h10 z" fill="var(--fig-accent)"/>
+  <text x="292" y="196" text-anchor="start" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">真空度 Ph = P₀ − Pa₂</text>
+  <text x="292" y="216" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">Ph &gt; 0，恒取正值</text>
+
+  <line x1="280" y1="86" x2="470" y2="86" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="280" y1="236" x2="470" y2="236" stroke="var(--fig-line)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="470" y1="96" x2="470" y2="226" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M470 88 l-4 9 h8 z" fill="var(--fig-ink)"/>
+  <path d="M470 234 l-4 -9 h8 z" fill="var(--fig-ink)"/>
+  <text x="482" y="200" text-anchor="start" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ink)">差压 ΔP = P₁ − P₂</text>
+  <text x="482" y="220" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">= Pa₁ − Pa₂</text>
+  <text x="482" y="240" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">高压侧减低压侧</text>
+
+  <rect x="40" y="318" width="600" height="32" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="339" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">同一测点：Pa = P₀ + P，Pa = P₀ − Ph　⇒　P = −Ph</text>
+</svg>

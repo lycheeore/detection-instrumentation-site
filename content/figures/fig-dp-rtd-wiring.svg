@@ -1,0 +1,72 @@
+<svg viewBox="0 0 680 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="热电阻两线制、三线制、四线制三种接法与引线电阻 r 的关系对照">
+  <!-- 列标题 -->
+  <text x="120" y="28" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">两线制</text>
+  <text x="340" y="28" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">三线制</text>
+  <text x="560" y="28" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">四线制（开尔文）</text>
+
+  <!-- ===== 两线制 ===== -->
+  <rect x="30" y="40" width="180" height="40" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="65" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">电桥 / 恒流源</text>
+  <path d="M80 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="72" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M80 146 V180 H95" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="96" y="133" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M160 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="152" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M160 146 V180 H145" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="176" y="133" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <rect x="95" y="172" width="50" height="16" fill="var(--fig-fill)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="120" y="212" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">R_t</text>
+  <text x="120" y="256" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">两根引线串在同一臂</text>
+  <text x="120" y="276" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">测得 R_t + 2r</text>
+
+  <!-- ===== 三线制 ===== -->
+  <rect x="250" y="40" width="180" height="40" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="65" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">电桥（相邻两臂）</text>
+  <path d="M280 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="272" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M280 146 V180 H310" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="266" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M390 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="382" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M390 146 V180" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="376" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M420 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="412" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M420 146 V180 H370" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="434" y="133" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <circle cx="390" cy="180" r="2.5" fill="var(--fig-ink)"/>
+  <rect x="310" y="172" width="60" height="16" fill="var(--fig-fill)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="340" y="212" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">R_t</text>
+  <text x="340" y="256" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">两根引线进相邻两臂</text>
+  <text x="340" y="276" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">三线等阻时抵消</text>
+
+  <!-- ===== 四线制 ===== -->
+  <rect x="470" y="40" width="180" height="40" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="560" y="65" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">恒流源 I + 电压表 V</text>
+  <path d="M490 80 V110" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <rect x="482" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M490 146 V180 H535" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="478" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M520 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="512" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M520 146 V180" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="508" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M600 80 V110" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="592" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M600 146 V180" fill="none" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="588" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <path d="M630 80 V110" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <rect x="622" y="110" width="16" height="36" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M630 146 V180 H585" fill="none" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="618" y="133" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">r</text>
+  <circle cx="520" cy="180" r="2.5" fill="var(--fig-ink)"/>
+  <circle cx="600" cy="180" r="2.5" fill="var(--fig-ink)"/>
+  <rect x="535" y="172" width="50" height="16" fill="var(--fig-fill)" stroke="var(--fig-accent2)" stroke-width="2"/>
+  <text x="560" y="212" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">R_t</text>
+  <line x1="470" y1="234" x2="500" y2="234" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <text x="506" y="238" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">电流回路 I⁺/I⁻</text>
+  <line x1="470" y1="254" x2="500" y2="254" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="506" y="258" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">电压端（无电流）</text>
+  <text x="560" y="276" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">彻底消除引线电阻</text>
+</svg>

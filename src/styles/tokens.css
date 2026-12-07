@@ -1,0 +1,82 @@
+/* 设计令牌：低饱和银白 × 墨黑 × 冷蓝青。深浅两套，语义变量唯一。 */
+:root,
+[data-theme='light'] {
+  --bg: #fbfaf8;
+  --bg-2: #f4f2ef;
+  --bg-3: #eceae6;
+  --bg-elev: #ffffff;
+  --line: #e3e0da;
+  --line-2: #d5d1ca;
+  --ink: #26231f;
+  --ink-2: #6f6a63;
+  --ink-3: #9a948c;
+  --accent: #4a6c8c;
+  --accent-soft: #e6edf3;
+  --accent-2: #b08a6a;
+  --accent-2-soft: #f5ece3;
+  --ok: #5f8065;
+  --ok-soft: #e7efe8;
+  --warn: #a6503e;
+  --warn-soft: #f6e8e4;
+  --shadow-1: 0 1px 2px rgba(38, 35, 31, 0.05);
+  --shadow-2: 0 8px 24px rgba(38, 35, 31, 0.08);
+  --shadow-3: 0 18px 48px rgba(38, 35, 31, 0.14);
+
+  /* 图（SVG 内联渲染时继承） */
+  --fig-ink: #26231f;
+  --fig-ink2: #8e8881;
+  --fig-line: #e3e0da;
+  --fig-bg: #fbfaf8;
+  --fig-fill: #f4f2ef;
+  --fig-fill2: #eceae6;
+  --fig-accent: #4a6c8c;
+  --fig-accent2: #b08a6a;
+  --fig-ok: #5f8065;
+  --fig-warn: #a6503e;
+  --fig-font: 'Inter', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+  --sidebar-w: 268px;
+  --toc-w: 232px;
+  --header-h: 56px;
+  --content-max: 820px;
+
+  --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+}
+
+[data-theme='dark'] {
+  --bg: #1c1a18;
+  --bg-2: #23211e;
+  --bg-3: #2c2925;
+  --bg-elev: #262320;
+  --line: #3a3733;
+  --line-2: #4a4641;
+  --ink: #e8e5e0;
+  --ink-2: #a9a299;
+  --ink-3: #7d766d;
+  --accent: #7fa3c4;
+  --accent-soft: #26323d;
+  --accent-2: #c9a27e;
+  --accent-2-soft: #33291f;
+  --ok: #8fb094;
+  --ok-soft: #243026;
+  --warn: #c87a68;
+  --warn-soft: #36241f;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-3: 0 18px 48px rgba(0, 0, 0, 0.5);
+
+  --fig-ink: #e8e5e0;
+  --fig-ink2: #9c958c;
+  --fig-line: #3a3733;
+  --fig-bg: #1c1a18;
+  --fig-fill: #26231f;
+  --fig-fill2: #302c28;
+  --fig-accent: #7fa3c4;
+  --fig-accent2: #c9a27e;
+  --fig-ok: #8fb094;
+  --fig-warn: #c87a68;
+}

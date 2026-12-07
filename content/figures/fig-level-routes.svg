@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 334" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="物位检测三条原理路线与八类仪表总图">
+  <text x="20" y="24" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">物位 H → 三条原理路线 → 八类仪表</text>
+
+  <rect x="20" y="42" width="200" height="46" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">① 力学原理</text>
+  <text x="120" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">敏感元件受力 ∝ 物位</text>
+
+  <rect x="240" y="42" width="200" height="46" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">② 距离原理</text>
+  <text x="340" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位 ↔ 界面距离变化</text>
+
+  <rect x="460" y="42" width="200" height="46" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="560" y="61" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">③ 强度原理</text>
+  <text x="560" y="80" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">强度量随物位增减</text>
+
+  <line x1="120" y1="88" x2="120" y2="104" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <line x1="340" y1="88" x2="340" y2="104" stroke="var(--fig-accent)" stroke-width="1.5"/>
+  <line x1="560" y1="88" x2="560" y2="104" stroke="var(--fig-accent)" stroke-width="1.5"/>
+
+  <rect x="20" y="104" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="120" y="124" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">静压式</text>
+  <text x="120" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→静压 Δp→4~20 mA</text>
+
+  <rect x="20" y="162" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="120" y="182" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">浮力式</text>
+  <text x="120" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→浮力/位移→电量</text>
+
+  <rect x="20" y="220" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="120" y="240" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">音叉式</text>
+  <text x="120" y="260" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">料面接触→振幅频率下降</text>
+
+  <rect x="240" y="104" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="340" y="124" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">超声波</text>
+  <text x="340" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→声波往返时间 t</text>
+
+  <rect x="240" y="162" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="340" y="182" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">雷达（微波）</text>
+  <text x="340" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→微波往返时间</text>
+
+  <text x="340" y="246" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">（光学法同属此路线）</text>
+
+  <rect x="460" y="104" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="560" y="124" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">射线式</text>
+  <text x="560" y="144" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→透射强度 I</text>
+
+  <rect x="460" y="162" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="560" y="182" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">电容式</text>
+  <text x="560" y="202" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→电容量 C</text>
+
+  <rect x="460" y="220" width="200" height="48" rx="6" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <text x="560" y="240" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">电阻式</text>
+  <text x="560" y="260" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位→电阻值 R</text>
+
+  <rect x="20" y="282" width="640" height="32" rx="6" fill="var(--fig-fill2)" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="303" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">物位开关：原理与同类连续测量仪表相同，取信号后做阈值判断 → 输出开关量</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg viewBox="0 0 680 302" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="补偿导线三种接法对比：正确、极性接反、分度号错配">
+  <rect x="20" y="16" width="200" height="266" rx="6" fill="none" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="120" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">① 正确接法</text>
+  <rect x="40" y="52" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="73" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热电偶 K 型</text>
+  <line x1="120" y1="84" x2="120" y2="104" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M120 110 l-4 -8 h8 z" fill="var(--fig-ink)"/>
+  <text x="112" y="100" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">型号匹配</text>
+  <text x="128" y="100" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">极性正确</text>
+  <rect x="40" y="110" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="131" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">补偿导线 KX</text>
+  <line x1="120" y1="142" x2="120" y2="162" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M120 168 l-4 -8 h8 z" fill="var(--fig-ink)"/>
+  <text x="112" y="158" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接点同温 tc</text>
+  <text x="128" y="158" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">仪表端 t₀</text>
+  <rect x="40" y="168" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="120" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">显示仪表 K 型</text>
+  <rect x="40" y="210" width="160" height="34" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-ok)" stroke-width="2"/>
+  <text x="120" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-ok)">示数正确 500 ℃</text>
+  <text x="120" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">E = E_K(t,tc) + E_K(tc,t₀)</text>
+
+  <rect x="240" y="16" width="200" height="266" rx="6" fill="none" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="340" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">② 极性接反</text>
+  <rect x="260" y="52" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="73" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热电偶 K 型</text>
+  <line x1="340" y1="84" x2="340" y2="104" stroke="var(--fig-warn)" stroke-width="1.5"/>
+  <path d="M340 110 l-4 -8 h8 z" fill="var(--fig-warn)"/>
+  <text x="332" y="100" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">型号匹配</text>
+  <text x="348" y="100" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">极性接反</text>
+  <rect x="260" y="110" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="340" y="131" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">补偿导线 KX</text>
+  <line x1="340" y1="142" x2="340" y2="162" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M340 168 l-4 -8 h8 z" fill="var(--fig-ink)"/>
+  <text x="332" y="158" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接点同温 tc</text>
+  <text x="348" y="158" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">仪表端 t₀</text>
+  <rect x="260" y="168" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">显示仪表 K 型</text>
+  <rect x="260" y="210" width="160" height="34" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="340" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-warn)">示数偏小 −2E(tc,t₀)</text>
+  <text x="340" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">E = E_K(t,tc) − E_K(tc,t₀)</text>
+
+  <rect x="460" y="16" width="200" height="266" rx="6" fill="none" stroke="var(--fig-line)" stroke-width="1.5"/>
+  <text x="560" y="38" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">③ 分度号错配</text>
+  <rect x="480" y="52" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="560" y="73" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">热电偶 K 型</text>
+  <line x1="560" y1="84" x2="560" y2="104" stroke="var(--fig-warn)" stroke-width="1.5"/>
+  <path d="M560 110 l-4 -8 h8 z" fill="var(--fig-warn)"/>
+  <text x="552" y="100" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-warn)">型号错配</text>
+  <text x="568" y="100" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ok)">极性正确</text>
+  <rect x="480" y="110" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="560" y="131" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">补偿导线 EX</text>
+  <line x1="560" y1="142" x2="560" y2="162" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <path d="M560 168 l-4 -8 h8 z" fill="var(--fig-ink)"/>
+  <text x="552" y="158" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">接点同温 tc</text>
+  <text x="568" y="158" text-anchor="start" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">仪表端 t₀</text>
+  <rect x="480" y="168" width="160" height="32" rx="5" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="560" y="189" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink)">显示仪表 K 型</text>
+  <rect x="480" y="210" width="160" height="34" rx="5" fill="var(--fig-fill2)" stroke="var(--fig-warn)" stroke-width="2"/>
+  <text x="560" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="13" font-weight="600" fill="var(--fig-warn)">示数偏大 +ΔE</text>
+  <text x="560" y="268" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">E = E_K(t,tc) + E_EX(tc,t₀)</text>
+</svg>

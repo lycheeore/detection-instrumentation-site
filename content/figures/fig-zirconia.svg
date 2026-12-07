@@ -1,0 +1,40 @@
+<svg viewBox="0 0 680 274" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="氧化锆氧浓差电池：固体电解质、两侧电极与氧离子迁移">
+  <rect x="150" y="60" width="380" height="140" rx="8" fill="none" stroke="var(--fig-accent2)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="340" y="78" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent2)">加热炉 850 ℃ 恒温</text>
+
+  <rect x="160" y="88" width="36" height="84" rx="4" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <rect x="484" y="88" width="36" height="84" rx="4" fill="var(--fig-fill2)" stroke="var(--fig-ink)" stroke-width="1.5"/>
+
+  <rect x="200" y="92" width="280" height="76" rx="4" fill="var(--fig-fill)" stroke="var(--fig-ink)" stroke-width="2"/>
+  <text x="340" y="126" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-ink)">ZrO₂ 固体电解质</text>
+  <text x="340" y="146" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">掺 CaO，750 ℃ 以上才有氧离子导电</text>
+
+  <rect x="196" y="102" width="10" height="56" fill="var(--fig-ink)"/>
+  <rect x="474" y="102" width="10" height="56" fill="var(--fig-ink)"/>
+  <text x="212" y="85" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">铂电极</text>
+  <text x="468" y="85" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">铂电极</text>
+
+  <line x1="220" y1="178" x2="458" y2="178" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M458 178 l-10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="340" y="194" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">O²⁻ 迁移方向（高氧侧 → 低氧侧）</text>
+
+  <line x1="201" y1="102" x2="201" y2="30" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="479" y1="102" x2="479" y2="30" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="201" y1="30" x2="327" y2="30" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <line x1="363" y1="30" x2="479" y2="30" stroke="var(--fig-ink)" stroke-width="1.5"/>
+  <circle cx="345" cy="30" r="18" fill="var(--fig-fill2)" stroke="var(--fig-accent)" stroke-width="2"/>
+  <text x="345" y="36" text-anchor="middle" font-family="var(--fig-font)" font-size="15" font-weight="600" fill="var(--fig-accent)">E</text>
+  <line x1="440" y1="30" x2="408" y2="30" stroke="var(--fig-accent)" stroke-width="2"/>
+  <path d="M408 30 l10 -5 v10 z" fill="var(--fig-accent)"/>
+  <text x="424" y="22" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-accent)">e⁻</text>
+
+  <text x="155" y="118" text-anchor="end" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">参比气侧（高氧）</text>
+  <text x="155" y="136" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">空气 20.8%</text>
+  <text x="148" y="168" text-anchor="end" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">O₂ + 4e⁻ → 2O²⁻</text>
+  <text x="525" y="118" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">被测气侧（低氧）</text>
+  <text x="525" y="136" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">烟气 c_x</text>
+  <text x="530" y="168" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">2O²⁻ → O₂ + 4e⁻</text>
+
+  <text x="340" y="232" text-anchor="middle" font-family="var(--fig-font)" font-size="13" fill="var(--fig-ink)">E = (RT / nF) · ln(p_R / p_x)　n = 4</text>
+  <text x="340" y="254" text-anchor="middle" font-family="var(--fig-font)" font-size="12" fill="var(--fig-ink2)">空气参比 E(V) = 0.4961×10⁻⁴ · T · lg(20.8 / c_x)，T 必须用 K</text>
+</svg>
